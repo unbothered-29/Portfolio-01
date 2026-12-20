@@ -67,6 +67,9 @@ export function AboutSection() {
             {/* Professional Summary from Resume */}
             <div className="text-[14.5px] sm:text-[15.5px] md:text-[16.5px] text-[#34154E]/90 dark:text-[#F5F3FA]/90 font-normal leading-[1.7] max-w-2xl">
               <p>{RESUME_SUMMARY}</p>
+              <p className="mt-3 text-[13.5px] sm:text-[14.5px] text-[#583C7E] dark:text-[#C4B5FD]">
+                Currently learning backend development in Java.
+              </p>
             </div>
 
             {/* Compact Metadata Table */}

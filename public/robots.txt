@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jessicaa-chauhan.vercel.app/sitemap.xml

@@ -8,6 +8,7 @@ import { WorkSection } from "./components/WorkSection";
 import { StackSection } from "./components/StackSection";
 import { ExperienceSection } from "./components/ExperienceSection";
 import { AboutSection } from "./components/AboutSection";
+import { PersonalEditorialSpread } from "./components/PersonalEditorialSpread";
 import { ConnectSection } from "./components/ConnectSection";
 import { ContactSection } from "./components/ContactSection";
 import { ContactModal } from "./components/ContactModal";
@@ -81,6 +82,9 @@ function MainPortfolioContent() {
 
         {/* Section 5: About Me (Translucent Glass Panel & Lavender Folder) */}
         <AboutSection />
+
+        {/* Section 5.5: Editorial Off-the-Clock Spread */}
+        <PersonalEditorialSpread />
 
         {/* Section 6: Connect ("Have an idea in mind? Let's connect.") */}
         <ConnectSection />

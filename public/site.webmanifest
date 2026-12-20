@@ -1,0 +1,16 @@
+{
+  "name": "Jessicaa Chauhan – Frontend Web Developer Portfolio",
+  "short_name": "Jessicaa Chauhan",
+  "description": "Explore the portfolio of Jessicaa Chauhan, a Mumbai-based Frontend Web Developer building fast, responsive web apps with React, Next.js, and TypeScript.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FAFAFA",
+  "theme_color": "#34154E",
+  "icons": [
+    {
+      "src": "/star.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
