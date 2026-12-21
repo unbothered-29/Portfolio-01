@@ -49,8 +49,9 @@ export interface AwardItem {
 
 export interface CertificationItem {
   name: string;
-  duration: string;
+  duration?: string;
   hasCertificate?: boolean;
+  url?: string;
 }
 
 export interface LanguageItem {

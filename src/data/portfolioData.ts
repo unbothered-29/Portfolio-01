@@ -89,16 +89,24 @@ export const CERTIFICATIONS_DATA: CertificationItem[] = [
     name: "The Front-End Web Developer Bootcamp: HTML, CSS, JS & React",
     duration: "11 hrs",
     hasCertificate: true,
+    url: "https://www.udemy.com/certificate/UC-21d4b738-0b4d-476d-a994-0b098384394a/",
   },
   {
     name: "Complete JavaScript, XML, AJAX and React Bootcamp – Hands-On",
     duration: "12.5 hrs",
     hasCertificate: true,
+    url: "https://www.udemy.com/certificate/UC-37642b06-d4c1-4aaa-9e7f-92f8e0ef9274/",
   },
   {
     name: "Practical Next.js & React – Build a real WebApp with Next.js",
     duration: "11 hrs",
     hasCertificate: true,
+    url: "https://www.udemy.com/certificate/UC-d1660262-d8e0-4fa5-8cfb-60ec4cbf5e9f/",
+  },
+  {
+    name: "Object Oriented Programming - Basics to Advance (Java OOP)",
+    hasCertificate: true,
+    url: "https://www.udemy.com/certificate/UC-721bcffd-dd7e-4cd7-bdb7-2fddbd273590/",
   },
 ];
 

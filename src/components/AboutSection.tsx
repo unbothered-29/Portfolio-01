@@ -246,22 +246,51 @@ export function AboutSection() {
 
                 {activeTab === "certifications" && (
                   <div className="space-y-2.5">
-                    {CERTIFICATIONS_DATA.map((cert, idx) => (
-                      <div
-                        key={idx}
-                        className="flex items-center justify-between gap-3 p-2.5 rounded-xl bg-white/50 dark:bg-white/[0.03] border border-[#D6CBFF]/40 dark:border-white/5"
-                      >
-                        <div className="flex items-center gap-2">
-                          <Award className="w-4 h-4 text-[#583C7E] dark:text-[#C4B5FD] shrink-0" />
-                          <span className="text-xs sm:text-[12.5px] font-medium text-[#34154E] dark:text-white">
-                            {cert.name}
-                          </span>
+                    {CERTIFICATIONS_DATA.map((cert, idx) => {
+                      const content = (
+                        <>
+                          <div className="flex items-center gap-2 min-w-0">
+                            <Award className="w-4 h-4 text-[#583C7E] dark:text-[#C4B5FD] shrink-0" />
+                            <span className="text-xs sm:text-[12.5px] font-medium text-[#34154E] dark:text-white group-hover/cert:text-[#583C7E] dark:group-hover/cert:text-[#C4B5FD] transition-colors">
+                              {cert.name}
+                            </span>
+                          </div>
+                          <div className="flex items-center gap-2 shrink-0">
+                            {cert.duration && (
+                              <span className="text-[11px] font-mono px-2 py-0.5 rounded bg-[#E8E1F8] dark:bg-white/10 text-[#583C7E] dark:text-[#C4B5FD]">
+                                {cert.duration}
+                              </span>
+                            )}
+                            {cert.url && (
+                              <ExternalLink
+                                className="w-3.5 h-3.5 text-[#583C7E]/65 dark:text-[#C4B5FD]/70 group-hover/cert:text-[#34154E] dark:group-hover/cert:text-white transition-colors"
+                                aria-hidden="true"
+                              />
+                            )}
+                          </div>
+                        </>
+                      );
+
+                      return cert.url ? (
+                        <a
+                          key={idx}
+                          href={cert.url}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          aria-label={`View certificate: ${cert.name}`}
+                          className="group/cert flex items-center justify-between gap-3 p-2.5 rounded-xl bg-white/50 dark:bg-white/[0.03] hover:bg-white/90 dark:hover:bg-white/[0.08] border border-[#D6CBFF]/40 dark:border-white/5 hover:border-[#8B5CF6]/45 dark:hover:border-[#C4B5FD]/35 transition-all cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#8B5CF6]/60"
+                        >
+                          {content}
+                        </a>
+                      ) : (
+                        <div
+                          key={idx}
+                          className="flex items-center justify-between gap-3 p-2.5 rounded-xl bg-white/50 dark:bg-white/[0.03] border border-[#D6CBFF]/40 dark:border-white/5"
+                        >
+                          {content}
                         </div>
-                        <span className="text-[11px] font-mono shrink-0 px-2 py-0.5 rounded bg-[#E8E1F8] dark:bg-white/10 text-[#583C7E] dark:text-[#C4B5FD]">
-                          {cert.duration}
-                        </span>
-                      </div>
-                    ))}
+                      );
+                    })}
                   </div>
                 )}
 
