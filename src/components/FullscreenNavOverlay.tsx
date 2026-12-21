@@ -4,6 +4,7 @@ import { X, ArrowUpRight } from "lucide-react";
 import { useTheme } from "../context/ThemeContext";
 import { DESIGNER_NAME, SOCIAL_LINKS } from "../data/portfolioData";
 import { ThemeToggle } from "./ThemeToggle";
+import { downloadResumePdf } from "../utils/downloadResume";
 
 interface NavItem {
   id: string;
@@ -245,7 +246,11 @@ export function FullscreenNavOverlay({
                             href="/Jessicaa_Chauhan_Resume.pdf"
                             download="Jessicaa_Chauhan_Resume.pdf"
                             title="click to download"
-                            onClick={() => onClose()}
+                            onClick={(e) => {
+                              e.preventDefault();
+                              downloadResumePdf();
+                              window.setTimeout(onClose, 180);
+                            }}
                             onMouseEnter={() => setHoveredIndex(index)}
                             onMouseLeave={() => setHoveredIndex(null)}
                             onFocus={() => setHoveredIndex(index)}

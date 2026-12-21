@@ -381,9 +381,10 @@ doc
 sectionHeader('Certifications & Languages');
 
 const certList = [
-  { text: '•  The Front-End Web Developer Bootcamp: HTML, CSS, JS & React – 11 hrs ', linkText: '[Certificate]', url: 'https://udemy-certificate.b-cdn.net/UC-fc96a9cf-939e-4e44-8cb3-1b918f60f640.pdf' },
-  { text: '•  Complete JavaScript, XML, AJAX and React Bootcamp – Hands-On – 12.5 hrs ', linkText: '[Certificate]', url: 'https://udemy-certificate.b-cdn.net/UC-91c6bf48-3564-44b2-a42e-1e4113e6d246.pdf' },
-  { text: '•  Practical Next.js & React – Build a real WebApp with Next.js – 11 hrs ', linkText: '[Certificate]', url: 'https://udemy-certificate.b-cdn.net/UC-6ffc6cf0-7e4e-4f7f-a63e-32943714b35e.pdf' },
+  { text: '•  The Front-End Web Developer Bootcamp: HTML, CSS, JS & React – 11 hrs  ', linkText: '[Certificate]', url: 'https://www.udemy.com/certificate/UC-21d4b738-0b4d-476d-a994-0b098384394a/' },
+  { text: '•  Complete JavaScript, XML, AJAX and React Bootcamp – Hands-On – 12.5 hrs  ', linkText: '[Certificate]', url: 'https://www.udemy.com/certificate/UC-37642b06-d4c1-4aaa-9e7f-92f8e0ef9274/' },
+  { text: '•  Practical Next.js & React – Build a real WebApp with Next.js – 11 hrs  ', linkText: '[Certificate]', url: 'https://www.udemy.com/certificate/UC-d1660262-d8e0-4fa5-8cfb-60ec4cbf5e9f/' },
+  { text: '•  Object Oriented Programming - Basics to Advance (Java OOP)  ', linkText: '[Certificate]', url: 'https://www.udemy.com/certificate/UC-721bcffd-dd7e-4cd7-bdb7-2fddbd273590/' },
 ];
 
 certList.forEach(c => {

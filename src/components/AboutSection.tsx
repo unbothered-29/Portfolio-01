@@ -10,6 +10,7 @@ import {
 } from "../data/portfolioData";
 import { GlassCard } from "./GlassCard";
 import { LavenderFolder } from "./LavenderFolder";
+import { downloadResumePdf } from "../utils/downloadResume";
 import {
   GraduationCap,
   Trophy,
@@ -161,6 +162,10 @@ export function AboutSection() {
                   <a
                     href="/Jessicaa_Chauhan_Resume.pdf"
                     download="Jessicaa_Chauhan_Resume.pdf"
+                    onClick={(e) => {
+                      e.preventDefault();
+                      downloadResumePdf();
+                    }}
                     title="click to download"
                     aria-label="Download Resume"
                     className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-semibold bg-[#34154E]/[0.08] dark:bg-white/10 hover:bg-[#34154E] hover:text-white dark:hover:bg-[#C4B5FD] dark:hover:text-[#180F2E] text-[#34154E] dark:text-[#F5F3FA] border border-[#D6CBFF] dark:border-white/15 transition-all cursor-pointer"

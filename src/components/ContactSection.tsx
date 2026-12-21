@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { downloadResumePdf } from "../utils/downloadResume";
 
 interface ContactSectionProps {
   onOpenTalk?: () => void;
@@ -143,6 +144,10 @@ export function ContactSection({ onNavigate }: ContactSectionProps) {
                   <a
                     href="/Jessicaa_Chauhan_Resume.pdf"
                     download="Jessicaa_Chauhan_Resume.pdf"
+                    onClick={(e) => {
+                      e.preventDefault();
+                      downloadResumePdf();
+                    }}
                     className="inline-flex items-center gap-1.5 hover:text-[#34154E] dark:hover:text-white transition-colors duration-150 cursor-pointer"
                     aria-label="Download Resume"
                     title="click to download"
