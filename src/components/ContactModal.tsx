@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from "react";
 import { X, Copy, Check, Send, Mail, ArrowUpRight } from "lucide-react";
+import { FaGithub, FaLinkedin, FaInstagram } from "react-icons/fa6";
 import { SOCIAL_LINKS } from "../data/portfolioData";
 
 interface ContactModalProps {
@@ -228,17 +229,29 @@ export function ContactModal({ isOpen, onClose }: ContactModalProps) {
         <div className="mt-8 pt-6 border-t border-black/8 dark:border-white/10 flex items-center justify-between text-xs text-[#77747E] dark:text-[#A19BAE]">
           <span>Follow along</span>
           <div className="flex gap-4">
-            {SOCIAL_LINKS.filter(s => s.name !== "Email").slice(0, 3).map((link, i) => (
-              <a
-                key={i}
-                href={link.href}
-                target="_blank"
-                rel="noreferrer"
-                className="hover:text-[#18171C] dark:hover:text-white transition-colors inline-flex items-center gap-0.5"
-              >
-                {link.name} <ArrowUpRight className="w-2.5 h-2.5" />
-              </a>
-            ))}
+            {SOCIAL_LINKS.filter(s => s.name !== "Email").slice(0, 3).map((link, i) => {
+              const Icon =
+                link.name === "GitHub"
+                  ? FaGithub
+                  : link.name === "LinkedIn"
+                  ? FaLinkedin
+                  : link.name === "Instagram"
+                  ? FaInstagram
+                  : null;
+              return (
+                <a
+                  key={i}
+                  href={link.href}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="hover:text-[#18171C] dark:hover:text-white transition-colors inline-flex items-center gap-1.5"
+                >
+                  {Icon && <Icon className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />}
+                  <span>{link.name}</span>
+                  <ArrowUpRight className="w-2.5 h-2.5" />
+                </a>
+              );
+            })}
           </div>
         </div>
 

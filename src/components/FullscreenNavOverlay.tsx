@@ -1,6 +1,7 @@
 import React, { useState, useEffect, useCallback } from "react";
 import { motion, AnimatePresence } from "motion/react";
 import { X, ArrowUpRight } from "lucide-react";
+import { FaInstagram, FaLinkedin } from "react-icons/fa6";
 import { useTheme } from "../context/ThemeContext";
 import { DESIGNER_NAME, SOCIAL_LINKS } from "../data/portfolioData";
 import { ThemeToggle } from "./ThemeToggle";
@@ -448,20 +449,24 @@ export function FullscreenNavOverlay({
               {/* Left Social Links */}
               <div className="flex items-center gap-4 sm:gap-6 flex-wrap justify-center">
                 <a
-                  href="https://instagram.com"
+                  href="https://www.instagram.com/_jessicaa_27/"
                   target="_blank"
                   rel="noreferrer"
-                  className="hover:text-[#8B5CF6] dark:hover:text-[#A78BFA] transition-colors inline-flex items-center gap-1"
+                  className="hover:text-[#8B5CF6] dark:hover:text-[#A78BFA] transition-colors inline-flex items-center gap-1.5"
                 >
-                  Instagram <ArrowUpRight className="w-3 h-3 opacity-60" />
+                  <FaInstagram className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
+                  <span>Instagram</span>
+                  <ArrowUpRight className="w-3 h-3 opacity-60" />
                 </a>
                 <a
                   href="https://linkedin.com"
                   target="_blank"
                   rel="noreferrer"
-                  className="hover:text-[#8B5CF6] dark:hover:text-[#A78BFA] transition-colors inline-flex items-center gap-1"
+                  className="hover:text-[#8B5CF6] dark:hover:text-[#A78BFA] transition-colors inline-flex items-center gap-1.5"
                 >
-                  LinkedIn <ArrowUpRight className="w-3 h-3 opacity-60" />
+                  <FaLinkedin className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
+                  <span>LinkedIn</span>
+                  <ArrowUpRight className="w-3 h-3 opacity-60" />
                 </a>
               </div>
 

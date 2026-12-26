@@ -47,14 +47,6 @@ export function ProjectCard({ project, onSelect, index }: ProjectCardProps) {
             loading="lazy"
             className="w-full h-full object-cover object-top transform transition-transform duration-500 ease-out group-hover:scale-105"
           />
-
-          {/* Frosted Glass Floating Indicator on Hover */}
-          <div className="absolute inset-0 flex items-center justify-center pointer-events-none bg-black/0 group-hover:bg-black/15 dark:group-hover:bg-black/35 transition-colors duration-300">
-            <div className="opacity-0 group-hover:opacity-100 transform translate-y-2 group-hover:translate-y-0 transition-all duration-300 ease-out px-4 py-2 rounded-full bg-white/95 dark:bg-[#181622]/90 backdrop-blur-md border border-[#D6CBFF] dark:border-white/15 shadow-[0_8px_24px_rgba(24,15,46,0.15)] flex items-center gap-2 text-xs font-sora tracking-wider uppercase text-[#34154E] dark:text-white font-medium">
-              <span>View Case Study</span>
-              <ArrowUpRight className="w-3.5 h-3.5 text-[#583C7E] dark:text-[#C4B5FD]" />
-            </div>
-          </div>
         </div>
       </div>
 

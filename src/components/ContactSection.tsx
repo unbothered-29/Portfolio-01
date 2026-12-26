@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { FaLinkedin, FaGithub, FaInstagram } from "react-icons/fa6";
 import { downloadResumePdf } from "../utils/downloadResume";
 
 interface ContactSectionProps {
@@ -182,9 +183,10 @@ export function ContactSection({ onNavigate }: ContactSectionProps) {
                     href="https://linkedin.com/in/jessicaachauhan"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="hover:text-[#34154E] dark:hover:text-white transition-colors duration-150"
+                    className="inline-flex items-center gap-2 hover:text-[#34154E] dark:hover:text-white transition-colors duration-150"
                   >
-                    LinkedIn
+                    <FaLinkedin className="w-3.5 h-3.5 sm:w-4 sm:h-4 shrink-0" aria-hidden="true" />
+                    <span>LinkedIn</span>
                   </a>
                 </li>
                 <li>
@@ -192,19 +194,21 @@ export function ContactSection({ onNavigate }: ContactSectionProps) {
                     href="https://github.com/unbothered-29"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="hover:text-[#34154E] dark:hover:text-white transition-colors duration-150"
+                    className="inline-flex items-center gap-2 hover:text-[#34154E] dark:hover:text-white transition-colors duration-150"
                   >
-                    GitHub
+                    <FaGithub className="w-3.5 h-3.5 sm:w-4 sm:h-4 shrink-0" aria-hidden="true" />
+                    <span>GitHub</span>
                   </a>
                 </li>
                 <li>
                   <a
-                    href="https://instagram.com"
+                    href="https://www.instagram.com/_jessicaa_27/"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="hover:text-[#34154E] dark:hover:text-white transition-colors duration-150"
+                    className="inline-flex items-center gap-2 hover:text-[#34154E] dark:hover:text-white transition-colors duration-150"
                   >
-                    Instagram
+                    <FaInstagram className="w-3.5 h-3.5 sm:w-4 sm:h-4 shrink-0" aria-hidden="true" />
+                    <span>Instagram</span>
                   </a>
                 </li>
               </ul>

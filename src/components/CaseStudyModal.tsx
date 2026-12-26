@@ -1,5 +1,6 @@
 import React, { useEffect } from "react";
-import { X, ArrowUpRight, ArrowRight, Code2 } from "lucide-react";
+import { X, ArrowUpRight, ArrowRight } from "lucide-react";
+import { FaGithub } from "react-icons/fa6";
 import { Project } from "../types";
 import { PROJECTS } from "../data/portfolioData";
 
@@ -149,8 +150,8 @@ export function CaseStudyModal({ project, onClose, onSelectProject }: CaseStudyM
                   rel="noreferrer"
                   className="inline-flex items-center gap-1.5 text-xs font-mono uppercase tracking-wider text-[#18171C] dark:text-white hover:underline"
                 >
+                  <FaGithub className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
                   <span>Code</span>
-                  <Code2 className="w-3.5 h-3.5" />
                 </a>
               )}
             </div>
