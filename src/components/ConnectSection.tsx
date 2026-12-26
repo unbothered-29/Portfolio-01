@@ -7,7 +7,7 @@ interface ConnectSectionProps {
   onOpenContactModal?: () => void;
 }
 
-export function ConnectSection(_props: ConnectSectionProps = {}) {
+export function ConnectSection({ onOpenContactModal }: ConnectSectionProps = {}) {
   const sectionRef = useRef<HTMLElement>(null);
   const [mousePos, setMousePos] = useState<{ x: number; y: number } | null>(null);
   const [isHovered, setIsHovered] = useState(false);
@@ -209,14 +209,24 @@ export function ConnectSection(_props: ConnectSectionProps = {}) {
 
         {/* Action Row - Center Aligned Single Button */}
         <div className="mt-8 sm:mt-10 flex items-center justify-center w-full">
-          {/* Directly opens user's email client */}
-          <a
-            href={`mailto:${CONTACT_INFO.email}?subject=Hello%20Jessicaa%20—%20Inquiry`}
-            className="group relative inline-flex items-center justify-center gap-2.5 px-7 sm:px-8 py-3.5 rounded-full text-xs sm:text-[12.5px] font-semibold tracking-wider uppercase text-white bg-[#34154E] dark:bg-[#8B5CF6] hover:bg-[#260C3B] dark:hover:bg-[#7C3AED] shadow-[0_8px_25px_rgba(52,21,78,0.22)] dark:shadow-[0_8px_25px_rgba(139,92,246,0.35)] hover:-translate-y-0.5 active:translate-y-0 transition-all duration-200 cursor-pointer"
-          >
-            <span>Drop a message</span>
-            <Send className="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform" />
-          </a>
+          {onOpenContactModal ? (
+            <button
+              type="button"
+              onClick={onOpenContactModal}
+              className="group relative inline-flex items-center justify-center gap-2.5 px-7 sm:px-8 py-3.5 rounded-full text-xs sm:text-[12.5px] font-semibold tracking-wider uppercase text-white bg-[#34154E] dark:bg-[#8B5CF6] hover:bg-[#260C3B] dark:hover:bg-[#7C3AED] shadow-[0_8px_25px_rgba(52,21,78,0.22)] dark:shadow-[0_8px_25px_rgba(139,92,246,0.35)] hover:-translate-y-0.5 active:translate-y-0 transition-all duration-200 cursor-pointer"
+            >
+              <span>Drop a message</span>
+              <Send className="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform" />
+            </button>
+          ) : (
+            <a
+              href={`mailto:${CONTACT_INFO.email}?subject=Hello%20Jessicaa%20—%20Inquiry`}
+              className="group relative inline-flex items-center justify-center gap-2.5 px-7 sm:px-8 py-3.5 rounded-full text-xs sm:text-[12.5px] font-semibold tracking-wider uppercase text-white bg-[#34154E] dark:bg-[#8B5CF6] hover:bg-[#260C3B] dark:hover:bg-[#7C3AED] shadow-[0_8px_25px_rgba(52,21,78,0.22)] dark:shadow-[0_8px_25px_rgba(139,92,246,0.35)] hover:-translate-y-0.5 active:translate-y-0 transition-all duration-200 cursor-pointer"
+            >
+              <span>Drop a message</span>
+              <Send className="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform" />
+            </a>
+          )}
         </div>
       </div>
 

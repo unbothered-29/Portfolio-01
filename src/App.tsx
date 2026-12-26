@@ -87,7 +87,7 @@ function MainPortfolioContent() {
         <PersonalEditorialSpread />
 
         {/* Section 6: Connect ("Have an idea in mind? Let's connect.") */}
-        <ConnectSection />
+        <ConnectSection onOpenContactModal={() => setIsContactModalOpen(true)} />
 
         {/* Section 7: Signature Editorial Contact & Giant Wordmark Footer */}
         <ContactSection
