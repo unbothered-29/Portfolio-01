@@ -10,11 +10,16 @@ interface ContactModalProps {
 
 export function ContactModal({ isOpen, onClose }: ContactModalProps) {
   const [copied, setCopied] = useState(false);
+  const [copiedMessage, setCopiedMessage] = useState(false);
   const [formState, setFormState] = useState({ name: "", email: "", message: "" });
   const [isSubmitting, setIsSubmitting] = useState(false);
-  const [isSuccess, setIsSuccess] = useState(false);
+  const [submitMode, setSubmitMode] = useState<"idle" | "sent" | "mailto">("idle");
+  const [submitError, setSubmitError] = useState<string | null>(null);
+  const [mailtoUrl, setMailtoUrl] = useState<string>("");
+  const [savedMessageText, setSavedMessageText] = useState<string>("");
 
   const emailAddress = "chauhanjessicaa27@gmail.com";
+  const formEndpoint = (import.meta.env.VITE_CONTACT_FORM_ENDPOINT as string | undefined)?.trim();
 
   useEffect(() => {
     const handleKeyDown = (e: KeyboardEvent) => {
@@ -25,7 +30,9 @@ export function ContactModal({ isOpen, onClose }: ContactModalProps) {
       document.body.style.overflow = "hidden";
       window.addEventListener("keydown", handleKeyDown);
     } else {
-      setIsSuccess(false);
+      setSubmitMode("idle");
+      setSubmitError(null);
+      setCopiedMessage(false);
     }
 
     return () => {
@@ -40,22 +47,71 @@ export function ContactModal({ isOpen, onClose }: ContactModalProps) {
       setCopied(true);
       setTimeout(() => setCopied(false), 2400);
     } catch {
-      // fallback
       setCopied(true);
       setTimeout(() => setCopied(false), 2400);
     }
   };
 
-  const handleSubmit = (e: React.FormEvent) => {
-    e.preventDefault();
-    if (!formState.email) return;
+  const handleCopyMessage = async () => {
+    if (!savedMessageText) return;
+    try {
+      await navigator.clipboard.writeText(savedMessageText);
+      setCopiedMessage(true);
+      setTimeout(() => setCopiedMessage(false), 2400);
+    } catch {
+      setCopiedMessage(true);
+      setTimeout(() => setCopiedMessage(false), 2400);
+    }
+  };
 
-    setIsSubmitting(true);
-    setTimeout(() => {
-      setIsSubmitting(false);
-      setIsSuccess(true);
-      setFormState({ name: "", email: "", message: "" });
-    }, 600);
+  const handleSubmit = async (e: React.FormEvent) => {
+    e.preventDefault();
+    const name = formState.name.trim();
+    const email = formState.email.trim();
+    const message = formState.message.trim();
+    if (!name || !email || !message) return;
+
+    setSubmitError(null);
+
+    if (formEndpoint) {
+      setIsSubmitting(true);
+      try {
+        const res = await fetch(formEndpoint, {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+            Accept: "application/json",
+          },
+          body: JSON.stringify({ name, email, message }),
+        });
+        if (!res.ok) {
+          throw new Error("Delivery failed");
+        }
+        setSubmitMode("sent");
+        setFormState({ name: "", email: "", message: "" });
+      } catch {
+        setSubmitError("Could not send directly. You can try again or email me directly above.");
+      } finally {
+        setIsSubmitting(false);
+      }
+      return;
+    }
+
+    const subject = `Portfolio Inquiry from ${name}`;
+    const bodyText = `Hi Jessicaa,\n\n${message}\n\nBest,\n${name}\n${email}`;
+    const href = `mailto:${emailAddress}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(bodyText)}`;
+
+    setSavedMessageText(`Subject: ${subject}\n\n${bodyText}`);
+    setMailtoUrl(href);
+    setSubmitMode("mailto");
+
+    // Trigger default mail app via anchor click to avoid popup/iframe issues
+    const anchor = document.createElement("a");
+    anchor.href = href;
+    anchor.style.display = "none";
+    document.body.appendChild(anchor);
+    anchor.click();
+    document.body.removeChild(anchor);
   };
 
   if (!isOpen) return null;
@@ -133,23 +189,69 @@ export function ContactModal({ isOpen, onClose }: ContactModalProps) {
           </button>
         </div>
 
-        {/* Message Form or Success State */}
-        {isSuccess ? (
+        {/* Message Form or Confirmation State */}
+        {submitMode === "sent" ? (
           <div className="mt-6 p-6 rounded-[24px] bg-emerald-50/70 dark:bg-emerald-950/40 border border-emerald-200 dark:border-emerald-800 text-center animate-in fade-in">
             <div className="w-10 h-10 rounded-full bg-emerald-100 dark:bg-emerald-900/60 text-emerald-700 dark:text-emerald-300 flex items-center justify-center mx-auto mb-3">
               <Check className="w-5 h-5 stroke-[2]" />
             </div>
             <h4 className="text-base font-medium text-[#18171C] dark:text-[#F5F3FA]">
-              Message received
+              Message sent
             </h4>
             <p className="mt-1.5 text-xs text-[#77747E] dark:text-[#A19BAE]">
               Thank you for reaching out. I'll get back to you within 24 hours.
             </p>
             <button
-              onClick={() => setIsSuccess(false)}
+              type="button"
+              onClick={() => setSubmitMode("idle")}
               className="mt-4 text-xs font-semibold uppercase tracking-wider text-[#18171C] dark:text-[#A78BFA] hover:underline cursor-pointer"
             >
               Send another note
+            </button>
+          </div>
+        ) : submitMode === "mailto" ? (
+          <div className="mt-6 p-6 rounded-[24px] bg-white/75 dark:bg-white/[0.05] border border-[#D6CBFF] dark:border-white/15 text-center animate-in fade-in">
+            <div className="w-10 h-10 rounded-full bg-[#34154E]/10 dark:bg-[#8B5CF6]/20 text-[#34154E] dark:text-[#C4B5FD] flex items-center justify-center mx-auto mb-3">
+              <Mail className="w-5 h-5 stroke-[1.8]" />
+            </div>
+            <h4 className="text-base font-medium text-[#18171C] dark:text-[#F5F3FA]">
+              Ready in your email app
+            </h4>
+            <p className="mt-1.5 text-xs text-[#58506E] dark:text-[#A19BAE] leading-relaxed">
+              Hit send in your email app to deliver your message straight to my inbox. If nothing opened, use the buttons below.
+            </p>
+            <div className="mt-4 flex flex-wrap items-center justify-center gap-2.5">
+              <a
+                href={mailtoUrl}
+                className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-[#18171C] dark:bg-[#8B5CF6] text-white text-xs font-medium hover:bg-black dark:hover:bg-[#7C3AED] transition-colors"
+              >
+                <Mail className="w-3.5 h-3.5" aria-hidden="true" />
+                <span>Open Email App</span>
+              </a>
+              <button
+                type="button"
+                onClick={handleCopyMessage}
+                className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-white dark:bg-white/10 border border-black/10 dark:border-white/15 text-xs font-medium text-[#18171C] dark:text-[#F5F3FA] hover:border-black/25 dark:hover:border-white/30 transition-colors cursor-pointer"
+              >
+                {copiedMessage ? (
+                  <>
+                    <Check className="w-3.5 h-3.5 text-emerald-600 dark:text-emerald-400" aria-hidden="true" />
+                    <span className="text-emerald-700 dark:text-emerald-300">Copied</span>
+                  </>
+                ) : (
+                  <>
+                    <Copy className="w-3.5 h-3.5" aria-hidden="true" />
+                    <span>Copy Message</span>
+                  </>
+                )}
+              </button>
+            </div>
+            <button
+              type="button"
+              onClick={() => setSubmitMode("idle")}
+              className="mt-4 block mx-auto text-xs font-semibold uppercase tracking-wider text-[#583C7E] dark:text-[#C4B5FD] hover:underline cursor-pointer"
+            >
+              Edit message
             </button>
           </div>
         ) : (
@@ -208,6 +310,12 @@ export function ContactModal({ isOpen, onClose }: ContactModalProps) {
               />
             </div>
 
+            {submitError && (
+              <p role="alert" className="text-xs text-rose-600 dark:text-rose-400">
+                {submitError}
+              </p>
+            )}
+
             <button
               type="submit"
               disabled={isSubmitting}
@@ -217,8 +325,8 @@ export function ContactModal({ isOpen, onClose }: ContactModalProps) {
                 <span>Sending...</span>
               ) : (
                 <>
-                  <span>Send Message</span>
-                  <Send className="w-3.5 h-3.5" />
+                  <span>{formEndpoint ? "Send Message" : "Compose & Send Email"}</span>
+                  <Send className="w-3.5 h-3.5" aria-hidden="true" />
                 </>
               )}
             </button>

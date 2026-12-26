@@ -1,7 +1,7 @@
 import React, { useState, useEffect, useCallback } from "react";
 import { motion, AnimatePresence } from "motion/react";
 import { X, ArrowUpRight } from "lucide-react";
-import { FaInstagram, FaLinkedin } from "react-icons/fa6";
+import { FaInstagram, FaLinkedin, FaGithub } from "react-icons/fa6";
 import { useTheme } from "../context/ThemeContext";
 import { DESIGNER_NAME, SOCIAL_LINKS } from "../data/portfolioData";
 import { ThemeToggle } from "./ThemeToggle";
@@ -449,23 +449,33 @@ export function FullscreenNavOverlay({
               {/* Left Social Links */}
               <div className="flex items-center gap-4 sm:gap-6 flex-wrap justify-center">
                 <a
-                  href="https://www.instagram.com/_jessicaa_27/"
+                  href="https://github.com/unbothered-29"
                   target="_blank"
-                  rel="noreferrer"
+                  rel="noopener noreferrer"
                   className="hover:text-[#8B5CF6] dark:hover:text-[#A78BFA] transition-colors inline-flex items-center gap-1.5"
                 >
-                  <FaInstagram className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
-                  <span>Instagram</span>
+                  <FaGithub className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
+                  <span>GitHub</span>
                   <ArrowUpRight className="w-3 h-3 opacity-60" />
                 </a>
                 <a
-                  href="https://linkedin.com"
+                  href="https://linkedin.com/in/jessicaachauhan"
                   target="_blank"
-                  rel="noreferrer"
+                  rel="noopener noreferrer"
                   className="hover:text-[#8B5CF6] dark:hover:text-[#A78BFA] transition-colors inline-flex items-center gap-1.5"
                 >
                   <FaLinkedin className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
                   <span>LinkedIn</span>
+                  <ArrowUpRight className="w-3 h-3 opacity-60" />
+                </a>
+                <a
+                  href="https://www.instagram.com/_jessicaa_27/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:text-[#8B5CF6] dark:hover:text-[#A78BFA] transition-colors inline-flex items-center gap-1.5"
+                >
+                  <FaInstagram className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
+                  <span>Instagram</span>
                   <ArrowUpRight className="w-3 h-3 opacity-60" />
                 </a>
               </div>
@@ -473,10 +483,10 @@ export function FullscreenNavOverlay({
               {/* Center / Right Email Direct */}
               <div className="flex items-center gap-3">
                 <a
-                  href={`mailto:${SOCIAL_LINKS[0]?.label || "chauhanjessicaa27@gmail.com"}`}
+                  href={`mailto:${SOCIAL_LINKS.find((s) => s.name === "Email")?.label || "chauhanjessicaa27@gmail.com"}`}
                   className="hover:text-[#8B5CF6] dark:hover:text-[#A78BFA] transition-colors"
                 >
-                  {SOCIAL_LINKS[0]?.label || "chauhanjessicaa27@gmail.com"}
+                  {SOCIAL_LINKS.find((s) => s.name === "Email")?.label || "chauhanjessicaa27@gmail.com"}
                 </a>
               </div>
             </motion.div>

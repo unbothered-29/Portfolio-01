@@ -104,9 +104,17 @@ export function ProjectCard({ project, onSelect, index }: ProjectCardProps) {
 
         {/* Minimal Text Actions */}
         <div className="mt-8 pt-4 flex flex-wrap items-center gap-x-7 gap-y-4">
-          <span className="inline-block text-xs font-semibold uppercase tracking-[0.18em] text-[#34154E] dark:text-white border-b border-[#34154E] dark:border-white pb-1 group-hover:border-[#583C7E] dark:group-hover:border-[#C4B5FD] group-hover:text-[#583C7E] dark:group-hover:text-[#C4B5FD] transition-colors duration-200">
+          <button
+            type="button"
+            onClick={(e) => {
+              e.stopPropagation();
+              onSelect(project);
+            }}
+            aria-label={`View case study for ${project.title}`}
+            className="inline-block text-xs font-semibold uppercase tracking-[0.18em] text-[#34154E] dark:text-white border-b border-[#34154E] dark:border-white pb-1 group-hover:border-[#583C7E] dark:group-hover:border-[#C4B5FD] group-hover:text-[#583C7E] dark:group-hover:text-[#C4B5FD] hover:text-[#583C7E] dark:hover:text-[#C4B5FD] hover:border-[#583C7E] dark:hover:border-[#C4B5FD] transition-colors duration-200 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#583C7E] dark:focus-visible:ring-[#C4B5FD] focus-visible:ring-offset-4 focus-visible:ring-offset-[#FAFAFA] dark:focus-visible:ring-offset-[#09080E] rounded-xs"
+          >
             View Case Study
-          </span>
+          </button>
 
           {project.liveUrl && (
             <a

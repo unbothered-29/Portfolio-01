@@ -163,7 +163,7 @@ export const PROJECTS: Project[] = [
       "https://images.unsplash.com/photo-1497366811353-6870744d04b2?q=80&w=1200&auto=format&fit=crop",
     ],
     liveUrl: "https://spit-sahyog.vercel.app",
-    githubUrl: "https://github.com/unbothered-29",
+    githubUrl: "https://github.com/YugChapherkar/SPIT-SAHYOG-14",
   },
   {
     id: "attendance-tracker",
@@ -210,7 +210,7 @@ export const PROJECTS: Project[] = [
       "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?q=80&w=1200&auto=format&fit=crop",
     ],
     liveUrl: "https://attendance-jess.vercel.app",
-    githubUrl: "https://github.com/unbothered-29/Attendance-Tracker.git",
+    githubUrl: "https://github.com/unbothered-29/Attendance-Tracker",
   },
   {
     id: "roamevo",
@@ -295,7 +295,7 @@ export const PROJECTS: Project[] = [
       "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=1200&auto=format&fit=crop",
     ],
     liveUrl: "https://sundown-studio-unbothered.vercel.app/",
-    githubUrl: "https://github.com/unbothered-29",
+    githubUrl: "https://github.com/unbothered-29/Sundown-Studio",
   },
 ];
 
@@ -336,6 +336,11 @@ export const SOCIAL_LINKS = [
     name: "LinkedIn",
     label: "linkedin.com/in/jessicaachauhan",
     href: "https://linkedin.com/in/jessicaachauhan",
+  },
+  {
+    name: "Instagram",
+    label: "@_jessicaa_27",
+    href: "https://www.instagram.com/_jessicaa_27/",
   },
   {
     name: "Email",

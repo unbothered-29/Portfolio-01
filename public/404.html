@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex" />
+    <title>Page Not Found — Jessicaa Chauhan</title>
+    <link rel="icon" type="image/svg+xml" href="/star.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,400&family=Sora:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem("portfolio_theme");
+          if (saved === "obsidian") {
+            document.documentElement.classList.add("dark");
+          } else if (!saved && window.matchMedia("(prefers-color-scheme: dark)").matches) {
+            document.documentElement.classList.add("dark");
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <style>
+      :root {
+        --bg: #fafafa;
+        --text: #34154e;
+        --muted: #58506e;
+        --accent: #583c7e;
+        --border: #d6cbff;
+        --card: rgba(255, 255, 255, 0.85);
+        --btn-bg: #34154e;
+        --btn-text: #ffffff;
+      }
+      html.dark {
+        --bg: #09080e;
+        --text: #f5f3fa;
+        --muted: #a19bae;
+        --accent: #c4b5fd;
+        --border: rgba(255, 255, 255, 0.14);
+        --card: rgba(24, 22, 34, 0.82);
+        --btn-bg: #8b5cf6;
+        --btn-text: #ffffff;
+      }
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      body {
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 24px;
+        background: var(--bg);
+        color: var(--text);
+        font-family: "Sora", system-ui, -apple-system, sans-serif;
+        position: relative;
+        overflow: hidden;
+      }
+      .glow {
+        position: fixed;
+        width: 480px;
+        height: 480px;
+        border-radius: 9999px;
+        background: radial-gradient(circle, rgba(167, 139, 250, 0.28), transparent 70%);
+        filter: blur(48px);
+        pointer-events: none;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+      }
+      main {
+        position: relative;
+        z-index: 1;
+        width: 100%;
+        max-width: 460px;
+        text-align: center;
+        padding: 44px 32px;
+        border-radius: 28px;
+        background: var(--card);
+        border: 1px solid var(--border);
+        backdrop-filter: blur(20px);
+        -webkit-backdrop-filter: blur(20px);
+        box-shadow: 0 20px 60px rgba(24, 15, 46, 0.08);
+      }
+      .star {
+        width: 34px;
+        height: 34px;
+        margin: 0 auto 18px;
+        display: block;
+      }
+      .eyebrow {
+        font-size: 11px;
+        letter-spacing: 0.22em;
+        text-transform: uppercase;
+        color: var(--accent);
+        font-weight: 600;
+      }
+      h1 {
+        margin-top: 12px;
+        font-family: "Fraunces", Georgia, serif;
+        font-size: 40px;
+        line-height: 1.08;
+        font-weight: 700;
+        letter-spacing: -0.02em;
+      }
+      h1 em {
+        font-weight: 400;
+        font-style: italic;
+        color: var(--accent);
+      }
+      p {
+        margin-top: 14px;
+        font-size: 14px;
+        line-height: 1.65;
+        color: var(--muted);
+      }
+      a.cta {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        margin-top: 28px;
+        padding: 13px 26px;
+        border-radius: 9999px;
+        background: var(--btn-bg);
+        color: var(--btn-text);
+        text-decoration: none;
+        font-size: 12px;
+        font-weight: 600;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        transition: transform 0.2s ease, opacity 0.2s ease;
+      }
+      a.cta:hover {
+        opacity: 0.92;
+        transform: translateY(-1px);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="glow" aria-hidden="true"></div>
+    <main>
+      <img src="/star.svg" alt="" class="star" aria-hidden="true" />
+      <span class="eyebrow">Error 404</span>
+      <h1>Page not <em>found.</em></h1>
+      <p>The page you are looking for might have been moved or doesn't exist. Let's get you back to the portfolio.</p>
+      <a href="/" class="cta">Back to Portfolio</a>
+    </main>
+  </body>
+</html>

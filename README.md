@@ -1,80 +1,97 @@
 # Jessicaa Chauhan — Frontend Developer Portfolio
 
 [![Live Portfolio](https://img.shields.io/badge/Live_Portfolio-jessicaa--chauhan.vercel.app-7C3AED?style=for-the-badge&logo=vercel&logoColor=white)](https://jessicaa-chauhan.vercel.app/)
-[![React 19](https://img.shields.io/badge/React-19.0-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://react.dev/)
-[![TypeScript](https://img.shields.io/badge/TypeScript-5.x-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![React 19](https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://react.dev/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-7.x-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![Tailwind CSS v4](https://img.shields.io/badge/Tailwind_CSS-v4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
 [![Vite](https://img.shields.io/badge/Vite-8.x-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vitejs.dev/)
 
 > **Live Demo:** [https://jessicaa-chauhan.vercel.app/](https://jessicaa-chauhan.vercel.app/)  
 > **Developer:** Jessicaa Chauhan ([@unbothered-29](https://github.com/unbothered-29))  
-> **Contact:** [chauhanjessicaa27@gmail.com](mailto:chauhanjessicaa27@gmail.com) · [LinkedIn](https://linkedin.com/in/jessicaachauhan)
+> **Contact:** [chauhanjessicaa27@gmail.com](mailto:chauhanjessicaa27@gmail.com) · [LinkedIn](https://linkedin.com/in/jessicaachauhan) · [Instagram](https://www.instagram.com/_jessicaa_27/)
 
 ---
 
 ## ✦ Overview
 
-A modern, editorial-style personal portfolio crafted for **Jessicaa Chauhan**, a frontend web developer and engineering undergraduate based in Mumbai, India. 
+A modern, editorial-style personal portfolio crafted for **Jessicaa Chauhan**, a frontend web developer and engineering undergraduate based in Mumbai, India.
 
-The website blends high-fashion editorial typography with tactile, translucent liquid-glass neumorphic surfaces, responsive layouts, rich micro-interactions, and accessible web standards.
+The website pairs editorial typography with translucent frosted-glass surfaces, responsive layouts, smooth micro-interactions, accessible landmarks, and full search-engine optimization.
 
 ---
 
 ## 🎨 Design System & Aesthetic
 
 - **Typography Hierarchy:**
-  - **Display / Headings:** *Fraunces* — variable optical serif with graceful italics.
-  - **Body / Interface:** *Sora* — geometric sans-serif engineered for clean readability.
+  - **Display / Headings:** *Fraunces* — variable optical serif with expressive italics.
+  - **Body / Interface:** *Sora* — geometric sans-serif engineered for crisp legibility.
   - **Monogram Accent:** *Lobster Two* & *After Regular*.
 - **Atmospheric Palette:**
   - **Light Mode (Daylight Lavender):** Soft lilac mist, frosted crystal glass highlights, amethyst borders, and deep eggplant text (`#34154E`).
-  - **Dark Mode (Obsidian Amethyst):** Deep cosmic charcoal (`#0C0A14`), violet ambient glow, and translucent glass cards.
+  - **Dark Mode (Obsidian Amethyst):** Deep cosmic charcoal (`#09080E`), violet ambient glow, and translucent glass cards.
 - **Interactive Surfaces:**
-  - Inverted hanging S-curve shelf navbar with smooth liquid glass backdrop blur.
-  - Custom fluid glass cursor with dynamic hover states.
-  - Animated ambient mesh orbs and magnetic cursor light tracking in the Connect section.
+  - Inverted hanging S-curve shelf navbar with liquid-glass backdrop blur.
+  - Custom fluid glass cursor for fine pointer devices.
+  - Animated ambient mesh orbs and magnetic cursor spotlight in the Connect section.
+  - Consistent brand logos (LinkedIn, GitHub, Instagram) placed alongside social links across the footer, navigation menu overlay, contact modal, and case studies.
 
 ---
 
 ## 📂 Portfolio Structure & Sections
 
 ### 1. Hero Section
-- Clean signature portrait avatar with interactive hand wave animation on hover.
-- Frosted liquid glass pill badge (*"Frontend Web Developer"*).
-- Editorial headline introducing Jessicaa's craft in building fast, functional, and visually compelling web applications.
-- Quick action buttons to view work or download the CV.
+- Signature portrait avatar with interactive hand-wave animation on hover.
+- Frosted glass role badge (*"Frontend Web Developer"*).
+- Editorial headline (`BUILD Digital EXPERIENCES.`) with quick actions to explore projects or reach out.
 
-### 2. Selected Work
-- **SPIT Sahyog (`spit-sahyog.vercel.app`):** Campus indoor navigation PWA with Leaflet.js, SVG floor plans, offline caching, and fuzzy search. Won *Pixel-Perfect Hackathon 2026*.
-- **Smart Attendance Tracker & AI Timetable Manager (`attendance-jess.vercel.app`):** Full-stack academic scheduling platform powered by React 19, Tailwind CSS, Firebase, and Google Gemini Vision for timetable OCR extraction.
-- Interactive case study drawer/modal with deep-dive technical architectural breakdown.
+### 2. My Projects (`01 / MY PROJECTS`)
+Showcases four curated live projects with scroll-stacking cards, alternating layouts, and dual actions:
+- **SPIT Sahyog** ([spit-sahyog.vercel.app](https://spit-sahyog.vercel.app)) — Mobile-first campus navigation PWA with Leaflet.js maps, custom SVG floor plans, fuzzy search, and IndexedDB offline caching. Won *1st Runner Up* at the Pixel Perfect ’26 Hackathon (80 teams).
+- **Smart Attendance Tracker & AI Timetable Manager** ([attendance-jess.vercel.app](https://attendance-jess.vercel.app)) — Full-stack academic scheduling and analytics platform built with React 19, Tailwind CSS, Firebase Auth/Firestore, and Google Gemini Vision OCR.
+- **Roamevo** ([roamevo.com](https://roamevo.com)) — Community-focused travel and tour web platform featuring curated group itineraries and campaign content.
+- **Sundown Studio** ([sundown-studio-unbothered.vercel.app](https://sundown-studio-unbothered.vercel.app/)) — High-craft frontend showcase built with vanilla HTML5, CSS3, JavaScript, GSAP 3, ScrollTrigger, and Locomotive Scroll.
 
-### 3. Stack & Technologies
-- Dual-direction infinite marquee showcasing frontend, backend, tools, and libraries.
-- Features React 19, Next.js, TypeScript, Tailwind CSS, Vite, Firebase, Gemini AI, Leaflet, Zustand, Docker, and Git.
+Each project card includes:
+- Clean image preview with subtle scale on hover (no floating overlay pill clutter).
+- **View Case Study** action opening a detailed modal with architecture notes, deliverables, gallery, live link, and GitHub repository link with the GitHub logo.
+- **View Project** external link opening the live project website directly in a new tab.
+
+### 3. My Stack (`02 / MY STACK`)
+- Dual-row infinite marquee driven by `requestAnimationFrame` for seamless looping in opposite directions.
+- Automatically pauses on hover or keyboard focus and reveals frosted-glass **left and right side arrow buttons** to smoothly glide both rows left or right (arrows stay accessible on touch/mobile viewports).
+- Displays **React, Next.js, TypeScript, Tailwind CSS, JavaScript, Vite, Java, HTML5, CSS3, Figma, Git, and GitHub**.
 
 ### 4. Experience & Leadership
-- **President — RGIT FE-SAHYOG (Aug 2026 – Present):** Directing a 30+ member student body, overseeing academic initiatives, hackathons, and student onboarding events.
-- **Content Team Head — Roamevo Private Limited (Feb 2026 – Present):** Formulating travel itineraries, brand marketing collateral, and digital social media campaigns.
+- **President — RGIT FE-SAHYOG (Aug 2026 – Present):** Leading a 30+ member student team, overseeing planning, execution, and onboarding events.
+- **Content Team Head — Roamevo Private Limited (Feb 2026 – Present):** Designing 10+ travel itineraries, promotional collateral, and social media campaigns.
 
-### 5. About & Philosophy
-- Detailed biography, engineering education at Rajiv Gandhi Institute of Technology (B.E. in AI & Data Science, 8.5 CGPA).
-- Interactive tabs for:
-  - **Philosophy & Focus Areas**
-  - **Certifications** (Udemy Bootcamps for Full-Stack, Next.js, and Modern JS)
-  - **Direct Resume PDF Download**
+### 5. About, Certifications & Off the Clock
+- Biography and education at **Rajiv Gandhi Institute of Technology (RGIT), Mumbai** (*B.E. in Artificial Intelligence & Data Science, 8.5 CGPA*).
+- **4 Linked Udemy Certifications** opening directly to verified certificate pages:
+  - [The Front-End Web Developer Bootcamp: HTML, CSS, JS & React](https://www.udemy.com/certificate/UC-21d4b738-0b4d-476d-a994-0b098384394a/) *(11 hrs)*
+  - [Complete JavaScript, XML, AJAX and React Bootcamp – Hands-On](https://www.udemy.com/certificate/UC-37642b06-d4c1-4aaa-9e7f-92f8e0ef9274/) *(12.5 hrs)*
+  - [Practical Next.js & React – Build a real WebApp with Next.js](https://www.udemy.com/certificate/UC-d1660262-d8e0-4fa5-8cfb-60ec4cbf5e9f/) *(11 hrs)*
+  - [Object Oriented Programming - Basics to Advance (Java OOP)](https://www.udemy.com/certificate/UC-721bcffd-dd7e-4cd7-bdb7-2fddbd273590/)
+- **Reliable Resume PDF Download** powered by an embedded client-side Blob downloader (`src/utils/downloadResume.ts`) so the 1-page PDF always opens cleanly after downloading across About, Footer, and Navigation Overlay.
+- **Off the Clock (*"Life outside the viewport."*):** Four equal-sized square, mobile-responsive visual plates:
+  - **Soundtrack** — Compact interactive audio player for *Softcore* by The Neighbourhood with slim frosted controls, skip ±10s, inline seek bar, collapsible volume popover, YouTube IFrame API playback, and Apple Music preview fallback.
+  - **Comfort food** — Coffee, desserts, creamy pasta, and crispy fries.
+  - **Wanderlust** — Trekking, mountain hikes, and adventure travel.
+  - **Visual craft** — Designing posters, itineraries, and layouts on Canva.
 
-### 6. Connect Section
-- Minimalist, boundaryless atmospheric canvas with:
-  - Interactive magnetic cursor spotlight that illuminates background geometric signal rings.
-  - Floating amethyst nebula mesh orbs.
-  - Giant faint watermark typography.
-  - Direct 1-click mail button opening the user's default client.
+### 6. Connect Section, Navigation Overlay & Footer
+- Interactive atmospheric **Connect** section with magnetic spotlight rings, ambient nebula orbs, and direct email action.
+- **Fullscreen Navigation Overlay** with editorial section jumps, direct `RESUME` download, and social links with **Instagram** (`@_jessicaa_27`) and **LinkedIn** logos.
+- **Footer Social Column** featuring **LinkedIn**, **GitHub**, and **Instagram** (`@_jessicaa_27`) with matching brand logos to the left of each name, plus **Privacy Policy** and legal info modals.
 
-### 7. Fullscreen Navigation Menu
-- Editorial typography overlay triggered from the notch navbar.
-- Section jumps with dashed hairline hover guides.
-- Dedicated **`RESUME`** menu action with instant PDF download and hover tooltip.
+---
+
+## 🔍 SEO & Accessibility
+
+- **Metadata & Social Cards:** Synced `<title>`, meta description, keywords, geo tags (`IN-MH` / Mumbai), canonical URL, OpenGraph (`og:type="profile"`), and Twitter Card metadata referencing `public/og-image.jpg`.
+- **Schema.org JSON-LD (`@graph`):** Rich structured data defining `Person` (occupation, organization, membership, awards, 4 Udemy `hasCredential` entries, resume link, and `sameAs` social profiles including GitHub, LinkedIn, and Instagram), `WebSite`, and `ProfilePage` with all four projects.
+- **Crawlability & Sitemap:** Semantic `<noscript>` fallback content, `public/sitemap.xml` with Google Image sitemap entry, `public/robots.txt`, and `public/site.webmanifest`.
+- **Accessibility:** Single `<main>` landmark, strict `h1 → h2 → h3` heading order, descriptive `aria-label`s for external links and marquee controls, decorative icons marked `aria-hidden="true"`, and `prefers-reduced-motion` support for the stack marquee.
 
 ---
 
@@ -83,12 +100,12 @@ The website blends high-fashion editorial typography with tactile, translucent l
 | Category | Technology |
 |---|---|
 | **Framework** | [React 19](https://react.dev/) |
-| **Language** | [TypeScript](https://www.typescriptlang.org/) |
+| **Language** | [TypeScript 7](https://www.typescriptlang.org/) |
 | **Styling** | [Tailwind CSS v4](https://tailwindcss.com/) with `@tailwindcss/vite` |
 | **Build Tool** | [Vite 8](https://vitejs.dev/) |
 | **Animations** | [Motion](https://motion.dev/) (Framer Motion v12) |
 | **Icons** | [Lucide React](https://lucide.dev/) & [React Icons](https://react-icons.github.io/react-icons/) |
-| **PDF Engine** | [PDFKit](https://pdfkit.org/) for precise LaTeX-fidelity resume generation |
+| **PDF Engine** | [PDFKit](https://pdfkit.org/) for 1-page LaTeX-style resume generation |
 
 ---
 
@@ -116,15 +133,17 @@ npm install
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) in your browser to view the application.
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-### Building for Production
+### Type Checking & Building for Production
 
 ```bash
+# Type-check the codebase
+npm run lint
+
+# Build production static assets into /dist
 npm run build
 ```
-
-This compiles TypeScript and outputs production-ready static assets to the `/dist` directory.
 
 ### Generating the Resume PDF
 
@@ -132,52 +151,66 @@ This compiles TypeScript and outputs production-ready static assets to the `/dis
 node scripts/generate-resume-pdf.cjs
 ```
 
-Generates an exact 1-page LaTeX-standard resume into `public/Jessicaa_Chauhan_Resume.pdf` and `public/resume.pdf`.
+Generates the 1-page resume PDF into `public/Jessicaa_Chauhan_Resume.pdf` and `public/resume.pdf`. (If you regenerate the PDF, also refresh the base64 payload in `src/utils/downloadResume.ts` so in-app downloads match.)
 
 ---
 
 ## 📁 Project Architecture
 
-```
+```text
 ├── public/
-│   ├── Jessicaa_Chauhan_Resume.pdf  # Exact downloadable resume
+│   ├── Jessicaa_Chauhan_Resume.pdf  # Direct downloadable resume
 │   ├── resume.pdf                   # Fallback resume path
+│   ├── og-image.jpg                 # OpenGraph / Twitter social preview image
+│   ├── robots.txt                   # Crawler directives
+│   ├── sitemap.xml                  # XML sitemap with image metadata
+│   ├── site.webmanifest             # Web app manifest
 │   ├── aurora.jpg                   # Atmospheric lighting asset
 │   ├── flower.jpg                   # Editorial visual accent
-│   ├── star.svg                     # Celestial star icon
+│   ├── star.svg                     # Celestial star mark
 │   └── fonts/                       # Local display font faces
 ├── scripts/
-│   └── generate-resume-pdf.cjs      # Automated PDFKit resume builder
+│   └── generate-resume-pdf.cjs      # Automated PDFKit resume generator
 ├── src/
+│   ├── assets/
+│   │   └── images/
+│   │       ├── food_waffle.jpg
+│   │       ├── neighbourhood_softcore.jpg
+│   │       ├── polaroid_design_1797753849253.jpg
+│   │       └── wanderlust_summit.jpg
 │   ├── components/
-│   │   ├── AboutSection.tsx         # Bio, education, tabs & CV link
-│   │   ├── CaseStudyModal.tsx       # Interactive project deep-dive modal
-│   │   ├── ConnectSection.tsx       # Dynamic background & message button
-│   │   ├── ContactModal.tsx         # Interactive contact dialog
-│   │   ├── ContactSection.tsx       # Editorial contact & large wordmark
-│   │   ├── ExperienceSection.tsx    # Leadership & work timeline
-│   │   ├── FullscreenNavOverlay.tsx # Fullscreen menu with resume action
-│   │   ├── GlassCard.tsx            # Translucent frosted container
-│   │   ├── GlassCursor.tsx          # Dynamic liquid pointer effect
-│   │   ├── GlassNavbar.tsx          # Hanging S-curve notch header
-│   │   ├── Hero.tsx                 # Hero section & waving character
-│   │   ├── ProjectCard.tsx          # Interactive project card
-│   │   ├── StackSection.tsx         # Tech stack marquee
-│   │   ├── ThemeToggle.tsx          # Smooth light/dark switch
-│   │   └── WorkSection.tsx          # Featured case studies
+│   │   ├── AboutSection.tsx           # Bio, education, linked Udemy certs & CV
+│   │   ├── CaseStudyModal.tsx         # Interactive project deep-dive & GitHub link
+│   │   ├── ConnectSection.tsx         # Atmospheric cursor-lit contact CTA
+│   │   ├── ContactModal.tsx           # Contact dialog with branded social icons
+│   │   ├── ContactSection.tsx         # Footer with branded LinkedIn, GitHub & Instagram
+│   │   ├── ExperienceSection.tsx      # Leadership & work timeline
+│   │   ├── FullscreenNavOverlay.tsx   # Fullscreen menu with social icons & resume
+│   │   ├── GlassCard.tsx              # Translucent frosted container
+│   │   ├── GlassCursor.tsx            # Dynamic liquid pointer effect
+│   │   ├── GlassNavbar.tsx            # Hanging S-curve notch header
+│   │   ├── Hero.tsx                   # Hero section & waving character
+│   │   ├── PersonalEditorialSpread.tsx# "Off the clock" 4-plate personal spread
+│   │   ├── ProjectCard.tsx            # Card with View Case Study & View Project links
+│   │   ├── SoundtrackPlayer.tsx       # Compact square audio player with volume popover
+│   │   ├── StackSection.tsx           # Hover-pausing marquee with left/right arrows
+│   │   ├── ThemeToggle.tsx            # Smooth light/dark switch
+│   │   └── WorkSection.tsx            # Curated 4-project showcase
 │   ├── context/
-│   │   ├── ThemeContext.tsx         # Obsidian/Daylight theme provider
+│   │   ├── ThemeContext.tsx           # Obsidian/Daylight theme provider
 │   │   └── PageTransitionContext.tsx
 │   ├── data/
-│   │   └── portfolioData.ts         # Central project, skill & experience data
-│   ├── types.ts                     # TypeScript interfaces
-│   ├── index.css                    # Tailwind CSS v4 entry point
-│   ├── main.tsx                     # React root mount
-│   └── App.tsx                      # Root application layout
-├── index.html                       # HTML5 template with SEO & social tags
-├── metadata.json                    # Application metadata
-├── tsconfig.json                    # TypeScript configuration
-└── vite.config.ts                   # Vite configuration
+│   │   └── portfolioData.ts           # Central project, cert, skill & experience data
+│   ├── utils/
+│   │   └── downloadResume.ts          # Embedded Blob downloader for resume PDF
+│   ├── types.ts                       # TypeScript interfaces
+│   ├── index.css                      # Tailwind CSS v4 entry point
+│   ├── main.tsx                       # React root mount
+│   └── App.tsx                        # Root application layout
+├── index.html                         # HTML5 template, SEO, JSON-LD & noscript
+├── metadata.json                      # Application metadata
+├── tsconfig.json                      # TypeScript configuration
+└── vite.config.ts                     # Vite configuration
 ```
 
 ---
@@ -188,6 +221,7 @@ Generates an exact 1-page LaTeX-standard resume into `public/Jessicaa_Chauhan_Re
 - **Email:** [chauhanjessicaa27@gmail.com](mailto:chauhanjessicaa27@gmail.com)
 - **GitHub:** [@unbothered-29](https://github.com/unbothered-29)
 - **LinkedIn:** [Jessicaa Chauhan](https://linkedin.com/in/jessicaachauhan)
+- **Instagram:** [@_jessicaa_27](https://www.instagram.com/_jessicaa_27/)
 
 ---
 
