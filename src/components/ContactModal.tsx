@@ -134,13 +134,9 @@ export function ContactModal({ isOpen, onClose }: ContactModalProps) {
         {/* Header */}
         <div className="flex items-start justify-between gap-4 pb-4 font-sora">
           <div>
-            <div className="flex items-center gap-2 text-xs font-semibold tracking-[0.14em] uppercase text-[#583C7E]/75 dark:text-[#A19BAE]">
-              <span className="w-2 h-2 rounded-full bg-emerald-500 inline-block" />
-              <span>Direct Inquiry</span>
-            </div>
             <h3
               id="contact-modal-title"
-              className="mt-2 font-fraunces text-2xl sm:text-3xl font-bold tracking-tight text-[#34154E] dark:text-[#F5F3FA]"
+              className="font-fraunces text-2xl sm:text-3xl font-bold tracking-tight text-[#34154E] dark:text-[#F5F3FA]"
             >
               Let's <span className="font-fraunces italic font-normal text-[#583C7E] dark:text-[#C4B5FD]">talk.</span>
             </h3>

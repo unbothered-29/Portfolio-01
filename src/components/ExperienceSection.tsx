@@ -724,10 +724,6 @@ export default experience;`;
                   {activeExp ? "JavaScript JSX" : "Plain Text"}
                 </span>
                 <span className="hidden sm:inline">Prettier</span>
-                <span className="text-[#583C7E] dark:text-[#C4B5FD] flex items-center gap-1 font-semibold">
-                  <span>✦</span>
-                  <span>experience</span>
-                </span>
               </div>
             </div>
           </div>
