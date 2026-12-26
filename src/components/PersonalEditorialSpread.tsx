@@ -168,7 +168,7 @@ export function PersonalEditorialSpread() {
               Off the clock
             </span>
 
-            <h3
+            <h2
               id="beyond-heading"
               className="font-fraunces text-[30px] sm:text-[42px] md:text-[48px] lg:text-[50px] font-bold tracking-tight text-[#34154E] dark:text-[#F5F3FA] leading-[1.05] text-balance"
             >
@@ -176,7 +176,7 @@ export function PersonalEditorialSpread() {
               <span className="font-fraunces italic font-normal text-[#583C7E] dark:text-[#C4B5FD]">
                 the viewport.
               </span>
-            </h3>
+            </h2>
           </div>
 
           {/* Interactive Hairline-Divided Index */}

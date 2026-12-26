@@ -188,9 +188,9 @@ export function AboutSection() {
                 {activeTab === "education" && (
                   <div className="space-y-3">
                     <div className="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1">
-                      <h4 className="font-semibold text-sm sm:text-[15px] text-[#34154E] dark:text-[#F5F3FA]">
+                      <h3 className="font-semibold text-sm sm:text-[15px] text-[#34154E] dark:text-[#F5F3FA]">
                         {EDUCATION_DATA.institution}
-                      </h4>
+                      </h3>
                       <span className="text-xs font-mono text-[#583C7E]/80 dark:text-[#C4B5FD]">
                         {EDUCATION_DATA.duration}
                       </span>

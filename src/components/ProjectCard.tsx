@@ -110,11 +110,25 @@ export function ProjectCard({ project, onSelect, index }: ProjectCardProps) {
           </div>
         )}
 
-        {/* Minimal Text Action */}
-        <div className="mt-8 pt-4">
+        {/* Minimal Text Actions */}
+        <div className="mt-8 pt-4 flex flex-wrap items-center gap-x-7 gap-y-4">
           <span className="inline-block text-xs font-semibold uppercase tracking-[0.18em] text-[#34154E] dark:text-white border-b border-[#34154E] dark:border-white pb-1 group-hover:border-[#583C7E] dark:group-hover:border-[#C4B5FD] group-hover:text-[#583C7E] dark:group-hover:text-[#C4B5FD] transition-colors duration-200">
             View Case Study
           </span>
+
+          {project.liveUrl && (
+            <a
+              href={project.liveUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              onClick={(e) => e.stopPropagation()}
+              aria-label={`View ${project.title} live website (opens in a new tab)`}
+              className="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-[0.18em] text-[#583C7E] dark:text-[#C4B5FD] border-b border-[#583C7E]/50 dark:border-[#C4B5FD]/50 pb-1 hover:text-[#34154E] dark:hover:text-white hover:border-[#34154E] dark:hover:border-white transition-colors duration-200"
+            >
+              <span>View Project</span>
+              <ArrowUpRight className="w-3.5 h-3.5" aria-hidden="true" />
+            </a>
+          )}
         </div>
       </div>
     </article>

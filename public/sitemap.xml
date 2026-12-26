@@ -1,14 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+>
   <url>
     <loc>https://jessicaa-chauhan.vercel.app/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://jessicaa-chauhan.vercel.app/og-image.jpg</image:loc>
+      <image:title>Jessicaa Chauhan – Frontend Web Developer Portfolio</image:title>
+      <image:caption>Portfolio preview card for Jessicaa Chauhan, Frontend Web Developer based in Mumbai, India</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://jessicaa-chauhan.vercel.app/Jessicaa_Chauhan_Resume.pdf</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>

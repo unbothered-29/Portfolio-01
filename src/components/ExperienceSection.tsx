@@ -390,7 +390,7 @@ export default experience;`;
           {/* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
               RIGHT EDITOR PANE (Tabs + Syntax Code + Status Bar)
               ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */}
-          <main
+          <div
             role="tabpanel"
             aria-label={
               activeExp
@@ -730,7 +730,7 @@ export default experience;`;
                 </span>
               </div>
             </div>
-          </main>
+          </div>
         </div>
       </div>
     </section>

@@ -46,7 +46,8 @@ export function ContactSection({ onNavigate }: ContactSectionProps) {
               <div className="w-6 h-6 sm:w-7 sm:h-7 flex items-center justify-center transition-transform duration-300 group-hover:rotate-12 group-hover:scale-110 shrink-0">
                 <img
                   src="/star.svg"
-                  alt="Star icon"
+                  alt=""
+                  aria-hidden="true"
                   className="w-full h-full object-contain pointer-events-none drop-shadow-[0_2px_6px_rgba(147,112,219,0.35)]"
                 />
               </div>
