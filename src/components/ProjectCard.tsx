@@ -1,6 +1,7 @@
 import React from "react";
 import { ArrowUpRight } from "lucide-react";
 import { Project } from "../types";
+import { getProjectPath } from "../lib/projectRoutes";
 import { cn } from "../lib/utils";
 
 interface ProjectCardProps {
@@ -18,7 +19,7 @@ export function ProjectCard({ project, onSelect, index }: ProjectCardProps) {
       id={`project-item-${project.id}`}
       onClick={() => onSelect(project)}
       style={{
-        top: `clamp(64px, 9vh, 84px)`,
+        top: `clamp(56px, 7vh, 80px)`,
         zIndex: index + 1,
       }}
       className={cn(
@@ -122,17 +123,20 @@ export function ProjectCard({ project, onSelect, index }: ProjectCardProps) {
 
         {/* Minimal Text Actions */}
         <div className="mt-8 pt-4 flex flex-wrap items-center gap-x-7 gap-y-4">
-          <button
-            type="button"
+          <a
+            href={getProjectPath(project)}
             onClick={(e) => {
               e.stopPropagation();
-              onSelect(project);
+              if (!e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey && e.button === 0) {
+                e.preventDefault();
+                onSelect(project);
+              }
             }}
             aria-label={`View case study for ${project.title}`}
             className="inline-block text-xs font-semibold uppercase tracking-[0.18em] text-[#34154E] dark:text-white border-b border-[#34154E] dark:border-white pb-1 group-hover:border-[#583C7E] dark:group-hover:border-[#C4B5FD] group-hover:text-[#583C7E] dark:group-hover:text-[#C4B5FD] hover:text-[#583C7E] dark:hover:text-[#C4B5FD] hover:border-[#583C7E] dark:hover:border-[#C4B5FD] transition-colors duration-200 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#583C7E] dark:focus-visible:ring-[#C4B5FD] focus-visible:ring-offset-4 focus-visible:ring-offset-[#FAFAFA] dark:focus-visible:ring-offset-[#09080E] rounded-xs"
           >
             View Case Study
-          </button>
+          </a>
 
           {project.liveUrl && (
             <a

@@ -611,6 +611,7 @@ export function SoundtrackPlayer({ className = "" }: SoundtrackPlayerProps) {
       <img
         src={coverImg}
         alt="The Neighbourhood — Hard To Imagine The Neighbourhood Ever Changing album cover"
+        loading="lazy"
         referrerPolicy="no-referrer"
         className="relative z-10 w-full h-full object-cover object-center"
       />

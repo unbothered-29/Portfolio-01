@@ -16,7 +16,7 @@ const FOLDER_PHOTOS: PhotoItem[] = [
     id: "photo-left",
     title: "Exploration & Moments",
     caption: "Himachal & Trails",
-    image: "https://res.cloudinary.com/av9pwzc8/image/upload/v1790003221/img-left_kejqyt.webp",
+    image: "https://res.cloudinary.com/av9pwzc8/image/upload/f_auto,q_auto,c_limit,w_1400/v1790003221/img-left_kejqyt.webp",
     rotation: -10,
     offsetX: -54,
     offsetY: -10,
@@ -25,7 +25,7 @@ const FOLDER_PHOTOS: PhotoItem[] = [
     id: "photo-mid",
     title: "Visuals & Design",
     caption: "Late Nights & Systems",
-    image: "https://res.cloudinary.com/av9pwzc8/image/upload/v1790003219/img-middle_ba52qx.webp",
+    image: "https://res.cloudinary.com/av9pwzc8/image/upload/f_auto,q_auto,c_limit,w_1400/v1790003219/img-middle_ba52qx.webp",
     rotation: 0,
     offsetX: 0,
     offsetY: -38,
@@ -34,7 +34,7 @@ const FOLDER_PHOTOS: PhotoItem[] = [
     id: "photo-right",
     title: "Spatial & Architecture",
     caption: "Tactile Architecture",
-    image: "https://res.cloudinary.com/av9pwzc8/image/upload/v1790003222/img-right_sw0hpg.webp",
+    image: "https://res.cloudinary.com/av9pwzc8/image/upload/f_auto,q_auto,c_limit,w_1400/v1790003222/img-right_sw0hpg.webp",
     rotation: 10,
     offsetX: 54,
     offsetY: -10,
@@ -141,7 +141,7 @@ export function LavenderFolder() {
                   >
                     <img
                       src={photo.image}
-                      alt=""
+                      alt={`${photo.title} — ${photo.caption}`}
                       loading="lazy"
                       className="w-full h-full object-cover object-center"
                     />

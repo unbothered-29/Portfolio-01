@@ -5,13 +5,57 @@
 >
   <url>
     <loc>https://jessicaa-chauhan.vercel.app/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <image:image>
       <image:loc>https://jessicaa-chauhan.vercel.app/og-image.jpg</image:loc>
       <image:title>Jessicaa Chauhan – Frontend Web Developer Portfolio</image:title>
       <image:caption>Portfolio preview card for Jessicaa Chauhan, Frontend Web Developer based in Mumbai, India</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://jessicaa-chauhan.vercel.app/projects/spit-sahyog</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://res.cloudinary.com/av9pwzc8/image/upload/f_auto,q_auto,c_limit,w_1400/v1789919814/spit_qzyedx.png</image:loc>
+      <image:title>SPIT Sahyog</image:title>
+      <image:caption>SPIT Sahyog Smart Campus Navigation and Discovery PWA Interface</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://jessicaa-chauhan.vercel.app/projects/smart-attendance-tracker</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://res.cloudinary.com/av9pwzc8/image/upload/f_auto,q_auto,c_limit,w_1400/v1789919813/attendance_track_svjrlb.png</image:loc>
+      <image:title>Smart Attendance Tracker &amp; AI Timetable Manager</image:title>
+      <image:caption>Smart Attendance Tracker &amp; AI Timetable Manager with Gemini Vision</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://jessicaa-chauhan.vercel.app/projects/roamevo</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://res.cloudinary.com/av9pwzc8/image/upload/f_auto,q_auto,c_limit,w_1400/v1789919814/roamevo_gcy8mq.png</image:loc>
+      <image:title>Roamevo</image:title>
+      <image:caption>Roamevo Premium Travel and Tour Operating Platform Interface</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://jessicaa-chauhan.vercel.app/projects/sundown-studio</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://res.cloudinary.com/av9pwzc8/image/upload/f_auto,q_auto,c_limit,w_1400/v1789919813/html-js_hk3ass.png</image:loc>
+      <image:title>Sundown Studio</image:title>
+      <image:caption>Sundown Studio High-Craft Frontend Clone and Motion System Interface</image:caption>
     </image:image>
   </url>
   <url>

@@ -9,6 +9,8 @@ import {
   TechnicalSkillsGroup,
 } from '../types';
 
+export const SITE_URL = "https://jessicaa-chauhan.vercel.app";
+
 export const DESIGNER_NAME = "Jessicaa Chauhan";
 
 export const RESUME_SUMMARY =
@@ -119,12 +121,13 @@ export const LANGUAGES_DATA: LanguageItem[] = [
 export const PROJECTS: Project[] = [
   {
     id: "spit-sahyog",
+    slug: "spit-sahyog",
     title: "SPIT Sahyog",
     category: "Smart Campus Navigation & PWA",
     year: "2026",
     gridSpan: "col-span-12 lg:col-span-7",
     aspectRatio: "landscape",
-    image: "https://res.cloudinary.com/av9pwzc8/image/upload/v1789919814/spit_qzyedx.png",
+    image: "https://res.cloudinary.com/av9pwzc8/image/upload/f_auto,q_auto,c_limit,w_1400/v1789919814/spit_qzyedx.png",
     altText: "SPIT Sahyog Smart Campus Navigation and Discovery PWA Interface",
     client: "Sardar Patel Institute of Technology · Pixel Perfect ’26 (1st Runner Up)",
     brief: "Offline-ready campus navigation PWA with Leaflet maps and SVG floor plans.",
@@ -158,7 +161,7 @@ export const PROJECTS: Project[] = [
       "Won 1st Runner Up at the Pixel-Perfect Hackathon 2026 against 80 teams",
     ],
     gallery: [
-      "https://res.cloudinary.com/av9pwzc8/image/upload/v1789919814/spit_qzyedx.png",
+      "https://res.cloudinary.com/av9pwzc8/image/upload/f_auto,q_auto,c_limit,w_1400/v1789919814/spit_qzyedx.png",
       "https://images.unsplash.com/photo-1541829070764-84a7d30dd3f3?q=80&w=1400&auto=format&fit=crop",
       "https://images.unsplash.com/photo-1497366811353-6870744d04b2?q=80&w=1200&auto=format&fit=crop",
     ],
@@ -167,12 +170,13 @@ export const PROJECTS: Project[] = [
   },
   {
     id: "attendance-tracker",
+    slug: "smart-attendance-tracker",
     title: "Smart Attendance Tracker & AI Timetable Manager",
     category: "AI Academic Management & Analytics",
     year: "2026",
     gridSpan: "col-span-12 lg:col-span-5",
     aspectRatio: "portrait",
-    image: "https://res.cloudinary.com/av9pwzc8/image/upload/v1789919813/attendance_track_svjrlb.png",
+    image: "https://res.cloudinary.com/av9pwzc8/image/upload/f_auto,q_auto,c_limit,w_1400/v1789919813/attendance_track_svjrlb.png",
     altText: "Smart Attendance Tracker & AI Timetable Manager with Gemini Vision",
     client: "Academic Engineering Platform",
     brief: "Attendance analytics with Gemini Vision timetable scanning.",
@@ -205,7 +209,7 @@ export const PROJECTS: Project[] = [
       "Accounts for public holidays, semester calendars, and lecture vs. practical weighting",
     ],
     gallery: [
-      "https://res.cloudinary.com/av9pwzc8/image/upload/v1789919813/attendance_track_svjrlb.png",
+      "https://res.cloudinary.com/av9pwzc8/image/upload/f_auto,q_auto,c_limit,w_1400/v1789919813/attendance_track_svjrlb.png",
       "https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=1600&auto=format&fit=crop",
       "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?q=80&w=1200&auto=format&fit=crop",
     ],
@@ -214,12 +218,13 @@ export const PROJECTS: Project[] = [
   },
   {
     id: "roamevo",
+    slug: "roamevo",
     title: "Roamevo",
     category: "Travel & Tour Web Platform",
     year: "2026",
     gridSpan: "col-span-12 lg:col-span-5",
     aspectRatio: "portrait",
-    image: "https://res.cloudinary.com/av9pwzc8/image/upload/v1789919814/roamevo_gcy8mq.png",
+    image: "https://res.cloudinary.com/av9pwzc8/image/upload/f_auto,q_auto,c_limit,w_1400/v1789919814/roamevo_gcy8mq.png",
     altText: "Roamevo Premium Travel and Tour Operating Platform Interface",
     client: "Roamevo Private Limited",
     brief: "Travel platform for curated group expeditions and backpacking trips.",
@@ -247,7 +252,7 @@ export const PROJECTS: Project[] = [
       "Performance-optimized frontend with custom skeleton loaders and mobile-first drawer navigation",
     ],
     gallery: [
-      "https://res.cloudinary.com/av9pwzc8/image/upload/v1789919814/roamevo_gcy8mq.png",
+      "https://res.cloudinary.com/av9pwzc8/image/upload/f_auto,q_auto,c_limit,w_1400/v1789919814/roamevo_gcy8mq.png",
       "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?q=80&w=1600&auto=format&fit=crop",
       "https://images.unsplash.com/photo-1519681393784-d120267933ba?q=80&w=1400&auto=format&fit=crop",
     ],
@@ -255,12 +260,13 @@ export const PROJECTS: Project[] = [
   },
   {
     id: "sundown-studio",
+    slug: "sundown-studio",
     title: "Sundown Studio",
     category: "Creative Frontend & Motion",
     year: "2026",
     gridSpan: "col-span-12 lg:col-span-7",
     aspectRatio: "landscape",
-    image: "https://res.cloudinary.com/av9pwzc8/image/upload/v1789919813/html-js_hk3ass.png",
+    image: "https://res.cloudinary.com/av9pwzc8/image/upload/f_auto,q_auto,c_limit,w_1400/v1789919813/html-js_hk3ass.png",
     altText: "Sundown Studio High-Craft Frontend Clone and Motion System Interface",
     client: "Creative Engineering Demonstration",
     brief: "Frontend clone of Sundown Studio with GSAP motion and smooth scrolling.",
@@ -290,7 +296,7 @@ export const PROJECTS: Project[] = [
       "Fluid gooey blobs with CSS filter blur and keyframe morphing",
     ],
     gallery: [
-      "https://res.cloudinary.com/av9pwzc8/image/upload/v1789919813/html-js_hk3ass.png",
+      "https://res.cloudinary.com/av9pwzc8/image/upload/f_auto,q_auto,c_limit,w_1400/v1789919813/html-js_hk3ass.png",
       "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=1600&auto=format&fit=crop",
       "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=1200&auto=format&fit=crop",
     ],

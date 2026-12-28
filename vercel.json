@@ -1,0 +1,21 @@
+{
+  "trailingSlash": false,
+  "rewrites": [
+    {
+      "source": "/projects/spit-sahyog",
+      "destination": "/projects/spit-sahyog/index.html"
+    },
+    {
+      "source": "/projects/smart-attendance-tracker",
+      "destination": "/projects/smart-attendance-tracker/index.html"
+    },
+    {
+      "source": "/projects/roamevo",
+      "destination": "/projects/roamevo/index.html"
+    },
+    {
+      "source": "/projects/sundown-studio",
+      "destination": "/projects/sundown-studio/index.html"
+    }
+  ]
+}

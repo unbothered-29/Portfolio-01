@@ -33,7 +33,7 @@ export function WorkSection({ onSelectProject }: WorkSectionProps) {
         Alternating Editorial Showcase of 5 Projects with Scroll Stacking Effect
         Each card sticks on scroll and stacks with the subsequent project
       */}
-      <div className="relative space-y-12 sm:space-y-20">
+      <div className="relative space-y-24 sm:space-y-32 lg:space-y-44">
         {curatedProjects.map((project, idx) => (
           <ProjectCard
             key={project.id}

@@ -49,6 +49,7 @@ export function ContactSection({ onNavigate }: ContactSectionProps) {
                   src="/star.svg"
                   alt=""
                   aria-hidden="true"
+                  loading="lazy"
                   className="w-full h-full object-contain pointer-events-none drop-shadow-[0_2px_6px_rgba(147,112,219,0.35)]"
                 />
               </div>

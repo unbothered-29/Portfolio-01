@@ -76,6 +76,7 @@ const EXPERIENCES: ExperienceItem[] = [
 ];
 
 export function ExperienceSection() {
+  const [viewMode, setViewMode] = useState<"code" | "plain">("code");
   const [openTabIds, setOpenTabIds] = useState<string[]>(
     EXPERIENCES.map((e) => e.id)
   );
@@ -166,7 +167,7 @@ export default experience;`;
           1. SECTION INTRO: Consistent with portfolio hierarchy
           ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */}
       <div className="pb-8 sm:pb-12 border-b border-[#D6CBFF] dark:border-[#201D2A] mb-10 sm:mb-14 font-sora">
-        <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+        <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-5">
           <div>
             <span className="font-sora text-[10.5px] sm:text-[11px] uppercase tracking-[0.24em] text-[#583C7E]/75 dark:text-[#8D879C]">
               03 / EXPERIENCE
@@ -178,15 +179,106 @@ export default experience;`;
               </span>
             </h2>
           </div>
+
+          {/* Keyboard-Accessible View Toggle: Code view (default) | Plain view */}
+          <div
+            role="group"
+            aria-label="Experience view mode"
+            className="inline-flex self-start sm:self-end items-center p-1 rounded-full bg-white/[0.85] dark:bg-[#14111F]/90 border border-[#D6CBFF] dark:border-white/15 backdrop-blur-md shadow-[0_4px_16px_rgba(24,15,46,0.06)] dark:shadow-[0_4px_16px_rgba(0,0,0,0.4)]"
+          >
+            <button
+              type="button"
+              aria-pressed={viewMode === "code"}
+              onClick={() => setViewMode("code")}
+              className={cn(
+                "px-4 py-1.5 rounded-full text-xs font-sora font-medium transition-all duration-200 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#583C7E] dark:focus-visible:ring-[#C4B5FD]",
+                viewMode === "code"
+                  ? "bg-[#34154E] text-white dark:bg-[#C4B5FD] dark:text-[#180F2E] shadow-xs"
+                  : "text-[#583C7E]/85 dark:text-[#B4ACC8] hover:text-[#34154E] dark:hover:text-white"
+              )}
+            >
+              Code view
+            </button>
+            <button
+              type="button"
+              aria-pressed={viewMode === "plain"}
+              onClick={() => setViewMode("plain")}
+              className={cn(
+                "px-4 py-1.5 rounded-full text-xs font-sora font-medium transition-all duration-200 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#583C7E] dark:focus-visible:ring-[#C4B5FD]",
+                viewMode === "plain"
+                  ? "bg-[#34154E] text-white dark:bg-[#C4B5FD] dark:text-[#180F2E] shadow-xs"
+                  : "text-[#583C7E]/85 dark:text-[#B4ACC8] hover:text-[#34154E] dark:hover:text-white"
+              )}
+            >
+              Plain view
+            </button>
+          </div>
         </div>
       </div>
 
       {/* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-          2. MAIN EXPERIENCE EDITOR (VS Code Inspiration + Luxury)
+          2. CODE VIEW (Default) vs. PLAIN VIEW
           ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */}
-      <div
-        className={cn(
-          "relative rounded-2xl sm:rounded-3xl overflow-hidden font-sora transition-all duration-300",
+      <AnimatePresence mode="wait">
+        {viewMode === "plain" ? (
+          <motion.div
+            key="experience-plain-view"
+            initial={{ opacity: 0, y: 6 }}
+            animate={{ opacity: 1, y: 0 }}
+            exit={{ opacity: 0, y: -6 }}
+            transition={{ duration: 0.2, ease: "easeOut" }}
+            className="grid grid-cols-1 lg:grid-cols-2 gap-6 sm:gap-8 font-sora"
+          >
+            {EXPERIENCES.map((exp) => (
+              <article
+                key={exp.id}
+                className="flex flex-col h-full rounded-2xl sm:rounded-3xl bg-white/[0.88] dark:bg-[#110E1C]/[0.85] border border-[#E2DCF0] dark:border-[#2C2340] backdrop-blur-[24px] shadow-[0_16px_50px_rgba(24,15,46,0.06)] dark:shadow-[0_20px_60px_rgba(0,0,0,0.55)] p-6 sm:p-8"
+              >
+                <div className="flex flex-col sm:flex-row sm:items-start justify-between gap-2 pb-5 border-b border-[#E8E2F2] dark:border-[#241D35]">
+                  <div>
+                    <h3 className="font-fraunces text-2xl sm:text-[26px] font-bold tracking-tight text-[#34154E] dark:text-[#F5F3FA] leading-snug">
+                      {exp.role}
+                    </h3>
+                    <p className="mt-1 text-sm sm:text-[15px] font-medium text-[#583C7E] dark:text-[#C4B5FD]">
+                      {exp.company}
+                    </p>
+                  </div>
+                  <div className="text-xs sm:text-[13px] text-[#6B5E87] dark:text-[#B4ACC8] sm:text-right shrink-0">
+                    <div className="font-medium text-[#34154E]/90 dark:text-[#F5F3FA]/90">
+                      {exp.duration}
+                    </div>
+                    <div className="mt-0.5">{exp.location}</div>
+                  </div>
+                </div>
+
+                <ul className="mt-5 list-disc pl-5 space-y-2.5 text-sm sm:text-[15px] text-[#4E4566] dark:text-[#CFC8DF] leading-relaxed flex-1">
+                  {exp.responsibilities.map((item, idx) => (
+                    <li key={idx}>{item}</li>
+                  ))}
+                </ul>
+
+                <div className="mt-6 pt-5 border-t border-[#E8E2F2] dark:border-[#241D35] flex flex-wrap gap-2">
+                  {exp.skills.map((skill) => (
+                    <span
+                      key={skill}
+                      className="px-3 py-1 rounded-full text-xs font-medium bg-[#F4EFFC] dark:bg-[#1D172E] text-[#583C7E] dark:text-[#C4B5FD] border border-[#D6CBFF]/80 dark:border-[#382C5A]"
+                    >
+                      {skill}
+                    </span>
+                  ))}
+                </div>
+              </article>
+            ))}
+          </motion.div>
+        ) : (
+          <motion.div
+            key="experience-code-view"
+            initial={{ opacity: 0, y: 6 }}
+            animate={{ opacity: 1, y: 0 }}
+            exit={{ opacity: 0, y: -6 }}
+            transition={{ duration: 0.2, ease: "easeOut" }}
+            className={cn(
+              "relative rounded-2xl sm:rounded-3xl overflow-hidden font-sora transition-all duration-300",
           "bg-white/[0.88] dark:bg-[#110E1C]/[0.85]",
           "border border-[#E2DCF0] dark:border-[#2C2340]",
           "backdrop-blur-[24px]",
@@ -728,7 +820,9 @@ export default experience;`;
             </div>
           </div>
         </div>
-      </div>
+          </motion.div>
+        )}
+      </AnimatePresence>
     </section>
   );
 }

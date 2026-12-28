@@ -15,9 +15,9 @@ import {
 
 import { SoundtrackPlayer } from "./SoundtrackPlayer";
 import musicImg from "../assets/images/neighbourhood_softcore.jpg";
-import foodImg from "../assets/images/food_waffle.jpg";
+import foodImg from "../assets/images/food_waffle.webp";
 import travelImg from "../assets/images/wanderlust_summit.jpg";
-import designImg from "../assets/images/polaroid_design_1797753849253.jpg";
+import designImg from "../assets/images/polaroid_design_1797753849253.webp";
 
 interface PersonalPlate {
   id: string;
@@ -151,12 +151,12 @@ export function PersonalEditorialSpread() {
     <section
       id="beyond"
       aria-labelledby="beyond-heading"
-      className="relative z-10 w-full max-w-[1240px] mx-auto px-4 sm:px-8 md:px-12 py-16 md:py-24 font-sora"
+      className="relative z-10 w-full max-w-[1240px] mx-auto px-4 sm:px-8 md:px-12 pt-8 pb-12 md:pt-10 md:pb-16 font-sora"
     >
       {/* Top quiet hairline framing the spread */}
       <div
         aria-hidden="true"
-        className="w-full h-px bg-[#D6CBFF]/70 dark:bg-white/[0.08] mb-9 sm:mb-14 md:mb-16"
+        className="w-full h-px bg-[#D6CBFF]/70 dark:bg-white/[0.08] mb-6 sm:mb-8 md:mb-10"
       />
 
       {/* Asymmetric Monograph Spread */}
@@ -225,8 +225,8 @@ export function PersonalEditorialSpread() {
                       <span
                         className={`font-mono text-[10.5px] sm:text-[11px] tabular-nums transition-colors duration-200 ${
                           isActive
-                            ? "text-[#34154E] dark:text-[#C4B5FD]"
-                            : "text-[#583C7E]/45 dark:text-[#8D879C]"
+                            ? "text-[#34154E] font-semibold dark:text-[#C4B5FD]"
+                            : "text-[#583C7E]/80 dark:text-[#B4ACC8]"
                         }`}
                       >
                         {plate.number}
@@ -235,7 +235,7 @@ export function PersonalEditorialSpread() {
                         className={`font-fraunces text-[21px] sm:text-[26px] md:text-[28px] leading-none tracking-[-0.015em] transition-all duration-300 ${
                           isActive
                             ? "italic font-normal text-[#34154E] dark:text-[#F5F3FA]"
-                            : "font-normal text-[#34154E]/42 dark:text-[#F5F3FA]/38 group-hover:text-[#34154E]/80 dark:group-hover:text-[#F5F3FA]/75"
+                            : "font-normal text-[#34154E]/75 dark:text-[#D5CEE3] group-hover:text-[#34154E] dark:group-hover:text-white"
                         }`}
                       >
                         {plate.title}
@@ -301,6 +301,7 @@ export function PersonalEditorialSpread() {
                     <img
                       src={activePlate.image}
                       alt={activePlate.alt}
+                      loading="lazy"
                       referrerPolicy="no-referrer"
                       className="w-full h-full object-cover object-center"
                     />
@@ -346,6 +347,7 @@ export function PersonalEditorialSpread() {
                       <img
                         src={activePlate.image}
                         alt={activePlate.alt}
+                        loading="lazy"
                         referrerPolicy="no-referrer"
                         style={{ objectPosition: activePlate.objectPosition }}
                         onError={() =>
@@ -421,7 +423,7 @@ export function PersonalEditorialSpread() {
                     className={`relative aspect-[16/10] w-full overflow-hidden rounded-[10px] bg-gradient-to-br ${plate.fallbackGradient} transition-all duration-300 ${
                       isActive
                         ? "opacity-100 ring-1 ring-[#34154E]/35 dark:ring-[#C4B5FD]/60"
-                        : "opacity-50 grayscale-[45%] hover:opacity-85 hover:grayscale-0"
+                        : "opacity-70 grayscale-[25%] hover:opacity-95 hover:grayscale-0"
                     }`}
                   >
                     {!failedImages[plate.id] && (
@@ -436,10 +438,10 @@ export function PersonalEditorialSpread() {
                     )}
                   </div>
                   <span
-                    className={`mt-1.5 sm:mt-2 block px-0.5 text-[10px] sm:text-[11px] truncate transition-colors ${
+                    className={`mt-1.5 sm:mt-2 block px-0.5 text-[10.5px] sm:text-[11px] truncate transition-colors ${
                       isActive
-                        ? "font-medium text-[#34154E] dark:text-[#F5F3FA]"
-                        : "text-[#583C7E]/60 dark:text-[#8D879C]"
+                        ? "font-semibold text-[#34154E] dark:text-[#F5F3FA]"
+                        : "text-[#4B3966]/90 dark:text-[#C4BDD4] group-hover:text-[#34154E] dark:group-hover:text-white"
                     }`}
                   >
                     {plate.title}
@@ -466,7 +468,7 @@ export function PersonalEditorialSpread() {
       {/* Bottom quiet hairline */}
       <div
         aria-hidden="true"
-        className="w-full h-px bg-[#D6CBFF]/70 dark:bg-white/[0.08] mt-12 sm:mt-16 md:mt-20"
+        className="w-full h-px bg-[#D6CBFF]/70 dark:bg-white/[0.08] mt-8 sm:mt-10 md:mt-12"
       />
 
       {/* Fullscreen Monograph Lightbox */}

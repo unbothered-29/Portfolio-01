@@ -1,8 +1,9 @@
-import React, { useEffect } from "react";
+import React, { useEffect, useRef } from "react";
 import { X, ArrowUpRight, ArrowRight } from "lucide-react";
 import { FaGithub } from "react-icons/fa6";
 import { Project } from "../types";
 import { PROJECTS } from "../data/portfolioData";
+import { getProjectPath } from "../lib/projectRoutes";
 
 interface CaseStudyModalProps {
   project: Project | null;
@@ -11,6 +12,8 @@ interface CaseStudyModalProps {
 }
 
 export function CaseStudyModal({ project, onClose, onSelectProject }: CaseStudyModalProps) {
+  const modalBodyRef = useRef<HTMLDivElement>(null);
+
   useEffect(() => {
     const handleKeyDown = (e: KeyboardEvent) => {
       if (e.key === "Escape") {
@@ -18,16 +21,24 @@ export function CaseStudyModal({ project, onClose, onSelectProject }: CaseStudyM
       }
     };
 
+    const previousOverflow = document.body.style.overflow;
+
     if (project) {
       document.body.style.overflow = "hidden";
       window.addEventListener("keydown", handleKeyDown);
     }
 
     return () => {
-      document.body.style.overflow = "auto";
+      document.body.style.overflow = previousOverflow;
       window.removeEventListener("keydown", handleKeyDown);
     };
   }, [project, onClose]);
+
+  useEffect(() => {
+    if (project && modalBodyRef.current) {
+      modalBodyRef.current.scrollTop = 0;
+    }
+  }, [project?.id]);
 
   if (!project) return null;
 
@@ -53,6 +64,7 @@ export function CaseStudyModal({ project, onClose, onSelectProject }: CaseStudyM
 
       {/* Clean Minimal Editorial Modal Shell */}
       <div
+        ref={modalBodyRef}
         className="relative z-10 w-full max-w-4xl my-auto max-h-[92vh] overflow-y-auto rounded-2xl sm:rounded-3xl bg-[#FAFAFA] dark:bg-[#12101A] border border-[#D6CBFF] dark:border-white/10 shadow-2xl p-6 sm:p-10 md:p-12 text-[#34154E] dark:text-[#F5F3FA] font-sora transition-all"
         onClick={(e) => e.stopPropagation()}
       >
@@ -216,13 +228,19 @@ export function CaseStudyModal({ project, onClose, onSelectProject }: CaseStudyM
           {/* Bottom Actions: Next Case Study & Visit Experience */}
           <div className="pt-8 border-t border-black/8 dark:border-white/10 flex flex-wrap items-center justify-between gap-4">
             {onSelectProject && nextProject && (
-              <button
-                onClick={() => onSelectProject(nextProject)}
+              <a
+                href={getProjectPath(nextProject)}
+                onClick={(e) => {
+                  if (!e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey && e.button === 0) {
+                    e.preventDefault();
+                    onSelectProject(nextProject);
+                  }
+                }}
                 className="group inline-flex items-center gap-2 text-xs font-mono uppercase tracking-widest text-[#7C3AED] dark:text-[#C084FC] hover:opacity-80 transition-opacity cursor-pointer py-2"
               >
                 <span>Next Case Study: <span className="font-semibold text-[#18171C] dark:text-white group-hover:text-[#7C3AED] dark:group-hover:text-[#C084FC] transition-colors">{nextProject.title}</span></span>
                 <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
-              </button>
+              </a>
             )}
 
             {project.liveUrl && (
