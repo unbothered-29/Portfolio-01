@@ -31,14 +31,6 @@ export function GlassNavbar({ onNavigate, isMenuOpen, onToggleMenu }: GlassNavba
       {/* Hidden SVG Definitions for Precision S-Curve Clip-Paths */}
       <svg className="absolute w-0 h-0 pointer-events-none" aria-hidden="true">
         <defs>
-          {/* Compact mobile S-curves (32x52) so curves + content stay on one line at 320px */}
-          <clipPath id="navbar-left-ear-clip-sm" clipPathUnits="userSpaceOnUse">
-            <path d="M 0 0 C 15 0, 17 52, 32 52 L 32 0 Z" />
-          </clipPath>
-          <clipPath id="navbar-right-ear-clip-sm" clipPathUnits="userSpaceOnUse">
-            <path d="M 0 52 C 15 52, 17 0, 32 0 L 0 0 Z" />
-          </clipPath>
-          {/* Desktop S-curves (68x52) */}
           <clipPath id="navbar-left-ear-clip" clipPathUnits="userSpaceOnUse">
             <path d="M 0 0 C 32 0, 36 52, 68 52 L 68 0 Z" />
           </clipPath>
@@ -57,43 +49,23 @@ export function GlassNavbar({ onNavigate, isMenuOpen, onToggleMenu }: GlassNavba
             : "drop-shadow-[0_10px_24px_rgba(24,15,46,0.08)] dark:drop-shadow-[0_12px_30px_rgba(0,0,0,0.55)]"
         )}
       >
-        {/* Left Liquid Glass Shoulder (Mobile 32px) */}
-        <div
-          aria-hidden="true"
-          style={{ clipPath: "url(#navbar-left-ear-clip-sm)" }}
-          className={cn(
-            "sm:hidden absolute top-0 right-[calc(100%-0.5px)] w-[32px] h-[52px] pointer-events-none select-none z-10 transition-colors duration-200",
-            "backdrop-blur-[24px] backdrop-saturate-[180%]",
-            surfaceClass
-          )}
-        />
-        {/* Left Liquid Glass Shoulder (Desktop 68px) */}
+        {/* Left Liquid Glass Shoulder (S-Curve, with matching backdrop blur) */}
         <div
           aria-hidden="true"
           style={{ clipPath: "url(#navbar-left-ear-clip)" }}
           className={cn(
-            "hidden sm:block absolute top-0 right-[calc(100%-0.5px)] w-[68px] h-[52px] pointer-events-none select-none z-10 transition-colors duration-200",
+            "absolute top-0 right-[calc(100%-0.5px)] w-[68px] h-[52px] pointer-events-none select-none z-10 transition-colors duration-200",
             "backdrop-blur-[24px] backdrop-saturate-[180%]",
             surfaceClass
           )}
         />
 
-        {/* Right Liquid Glass Shoulder (Mobile 32px) */}
-        <div
-          aria-hidden="true"
-          style={{ clipPath: "url(#navbar-right-ear-clip-sm)" }}
-          className={cn(
-            "sm:hidden absolute top-0 left-[calc(100%-0.5px)] w-[32px] h-[52px] pointer-events-none select-none z-10 transition-colors duration-200",
-            "backdrop-blur-[24px] backdrop-saturate-[180%]",
-            surfaceClass
-          )}
-        />
-        {/* Right Liquid Glass Shoulder (Desktop 68px) */}
+        {/* Right Liquid Glass Shoulder (S-Curve, with matching backdrop blur) */}
         <div
           aria-hidden="true"
           style={{ clipPath: "url(#navbar-right-ear-clip)" }}
           className={cn(
-            "hidden sm:block absolute top-0 left-[calc(100%-0.5px)] w-[68px] h-[52px] pointer-events-none select-none z-10 transition-colors duration-200",
+            "absolute top-0 left-[calc(100%-0.5px)] w-[68px] h-[52px] pointer-events-none select-none z-10 transition-colors duration-200",
             "backdrop-blur-[24px] backdrop-saturate-[180%]",
             surfaceClass
           )}

@@ -313,7 +313,7 @@ export function PersonalEditorialSpread() {
                   type="button"
                   onClick={() => setLightboxOpen(true)}
                   aria-label="Open fullscreen player"
-                  className="absolute top-3 right-3 sm:top-4 sm:right-4 z-30 inline-flex items-center gap-1.5 px-3 py-1.5 sm:px-3.5 sm:py-2 rounded-full text-[11px] sm:text-[11.5px] font-medium text-white bg-black/40 hover:bg-black/60 backdrop-blur-md border border-white/20 transition-all duration-200 cursor-pointer opacity-95 sm:opacity-0 sm:group-hover:opacity-100 focus-visible:opacity-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/70 min-h-[34px] sm:min-h-[38px]"
+                  className="hidden sm:inline-flex absolute top-3 right-3 sm:top-4 sm:right-4 z-30 items-center gap-1.5 px-3 py-1.5 sm:px-3.5 sm:py-2 rounded-full text-[11px] sm:text-[11.5px] font-medium text-white bg-black/40 hover:bg-black/60 backdrop-blur-md border border-white/20 transition-all duration-200 cursor-pointer opacity-0 group-hover:opacity-100 focus-visible:opacity-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/70 min-h-[34px] sm:min-h-[38px]"
                 >
                   <span>Inspect</span>
                   <ArrowUpRight className="w-3.5 h-3.5" aria-hidden="true" />
@@ -381,7 +381,7 @@ export function PersonalEditorialSpread() {
                   type="button"
                   onClick={() => setLightboxOpen(true)}
                   aria-label="Open fullscreen plate viewer"
-                  className="absolute top-3 right-3 sm:top-4 sm:right-4 z-20 inline-flex items-center gap-1.5 px-3 py-1.5 sm:px-3.5 sm:py-2 rounded-full text-[11px] sm:text-[11.5px] font-medium text-white bg-black/40 hover:bg-black/60 backdrop-blur-md border border-white/20 transition-all duration-200 cursor-pointer opacity-95 sm:opacity-0 sm:group-hover:opacity-100 focus-visible:opacity-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/70 min-h-[34px] sm:min-h-[38px]"
+                  className="hidden sm:inline-flex absolute top-3 right-3 sm:top-4 sm:right-4 z-20 items-center gap-1.5 px-3 py-1.5 sm:px-3.5 sm:py-2 rounded-full text-[11px] sm:text-[11.5px] font-medium text-white bg-black/40 hover:bg-black/60 backdrop-blur-md border border-white/20 transition-all duration-200 cursor-pointer opacity-0 group-hover:opacity-100 focus-visible:opacity-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/70 min-h-[34px] sm:min-h-[38px]"
                 >
                   <span>Inspect</span>
                   <ArrowUpRight className="w-3.5 h-3.5" aria-hidden="true" />
