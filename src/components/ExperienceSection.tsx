@@ -547,7 +547,7 @@ export default experience;`;
               </div>
 
               {/* 4 & 5. EDITOR CODE CONTENT with Syntax Highlighting OR Empty State */}
-              <div className="p-4 sm:p-6 lg:p-8 overflow-x-auto min-h-[380px]">
+              <div className="p-4 sm:p-6 lg:p-8 overflow-x-auto mobile-no-scrollbar min-h-[380px]">
                 {activeExp ? (
                   <AnimatePresence mode="wait">
                     <motion.div
@@ -568,7 +568,7 @@ export default experience;`;
                       </div>
 
                       {/* Syntax Code Body */}
-                      <div className="flex-1 space-y-1 overflow-x-auto text-[#34154E] dark:text-[#F5F3FA]">
+                      <div className="flex-1 space-y-1 overflow-x-auto mobile-no-scrollbar text-[#34154E] dark:text-[#F5F3FA]">
                         {/* Line 01: Comment */}
                         <div className="text-[#16A34A] dark:text-[#6A9955] italic leading-relaxed">
                           // Professional Experience · {activeExp.company}

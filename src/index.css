@@ -393,6 +393,7 @@
 /* Scrollbar styling */
 ::-webkit-scrollbar {
   width: 6px;
+  height: 6px;
 }
 ::-webkit-scrollbar-track {
   background: #F8F7FC;
@@ -403,6 +404,25 @@
 }
 ::-webkit-scrollbar-thumb:hover {
   background: #B9A7FF;
+}
+
+/* Hide scrollbars while keeping scrolling functional */
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+@media (max-width: 767px) {
+  .mobile-no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .mobile-no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
 }
 
 /* Marquee Track Animations */
