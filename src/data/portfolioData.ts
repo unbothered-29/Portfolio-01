@@ -127,7 +127,7 @@ export const PROJECTS: Project[] = [
     image: "https://res.cloudinary.com/av9pwzc8/image/upload/v1789919814/spit_qzyedx.png",
     altText: "SPIT Sahyog Smart Campus Navigation and Discovery PWA Interface",
     client: "Sardar Patel Institute of Technology · Pixel Perfect ’26 (1st Runner Up)",
-    brief: "A mobile-first Progressive Web App (PWA) for campus navigation, combining interactive Leaflet maps with custom SVG floor plans to guide students, faculty, and visitors directly to classrooms, laboratories, and facilities even with limited connectivity.",
+    brief: "Offline-ready campus navigation PWA with Leaflet maps and SVG floor plans.",
     deliverables: [
       "Mobile-First PWA",
       "Interactive Leaflet Maps",
@@ -175,7 +175,7 @@ export const PROJECTS: Project[] = [
     image: "https://res.cloudinary.com/av9pwzc8/image/upload/v1789919813/attendance_track_svjrlb.png",
     altText: "Smart Attendance Tracker & AI Timetable Manager with Gemini Vision",
     client: "Academic Engineering Platform",
-    brief: "A full-stack attendance platform supporting timetable processing, division and lab-batch scheduling, and attendance analytics powered by Google Gemini Vision.",
+    brief: "Attendance analytics with Gemini Vision timetable scanning.",
     deliverables: [
       "Full-Stack Web App",
       "Google Gemini Vision OCR",
@@ -222,7 +222,7 @@ export const PROJECTS: Project[] = [
     image: "https://res.cloudinary.com/av9pwzc8/image/upload/v1789919814/roamevo_gcy8mq.png",
     altText: "Roamevo Premium Travel and Tour Operating Platform Interface",
     client: "Roamevo Private Limited",
-    brief: "A premium, community-focused travel and tour operating web platform built to curate group expeditions and backpacking trips for young travelers around Roam, Experience, and Evolve.",
+    brief: "Travel platform for curated group expeditions and backpacking trips.",
     deliverables: [
       "Frontend Architecture",
       "10+ Curated Itineraries",
@@ -263,7 +263,7 @@ export const PROJECTS: Project[] = [
     image: "https://res.cloudinary.com/av9pwzc8/image/upload/v1789919813/html-js_hk3ass.png",
     altText: "Sundown Studio High-Craft Frontend Clone and Motion System Interface",
     client: "Creative Engineering Demonstration",
-    brief: "A high-craft frontend clone of Sundown Studio, built with vanilla HTML5, CSS3, and JavaScript, demonstrating precision motion choreography, cursor-tracking hover portals, and fluid scrolling.",
+    brief: "Frontend clone of Sundown Studio with GSAP motion and smooth scrolling.",
     deliverables: [
       "Inertia Smooth Scroll",
       "Cursor-Tracking Hover Previews",

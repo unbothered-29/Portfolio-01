@@ -176,7 +176,7 @@ export function StackSection() {
   return (
     <section
       id="stack"
-      className="relative z-10 w-full max-w-[1280px] mx-auto px-4 sm:px-8 md:px-12 pt-16 sm:pt-24 pb-20 sm:pb-28 md:pb-36 overflow-hidden"
+      className="relative z-10 w-full max-w-[1280px] mx-auto px-4 sm:px-8 md:px-12 py-16 md:py-24 overflow-hidden"
     >
       {/* Section Header: Minimal, matching the site style */}
       <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 pb-8 sm:pb-12 border-b border-[#D6CBFF] dark:border-[#201D2A] mb-10 sm:mb-14">
@@ -192,7 +192,7 @@ export function StackSection() {
 
       {/* Marquee Wrapper with Edge Blur, Hover Pause, and Side Arrow Controls */}
       <div
-        className="group/marquee relative w-full overflow-hidden pt-3 pb-12 sm:pb-16 md:pb-20 select-none"
+        className="group/marquee relative w-full overflow-hidden py-2 select-none"
         onMouseEnter={handleMouseEnter}
         onMouseLeave={handleMouseLeave}
         onFocus={handleFocus}

@@ -160,12 +160,12 @@ export default experience;`;
     <section
       id="experience"
       aria-label="Professional Experience"
-      className="relative z-10 w-full max-w-[1400px] mx-auto px-4 sm:px-6 md:px-10 lg:px-12 py-16 sm:py-24 md:py-32"
+      className="relative z-10 w-full max-w-[1280px] mx-auto px-4 sm:px-8 md:px-12 py-16 md:py-24"
     >
       {/* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
           1. SECTION INTRO: Consistent with portfolio hierarchy
           ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */}
-      <div className="pb-8 sm:pb-12 border-b border-[#D6CBFF] dark:border-[#201D2A] mb-10 sm:mb-14 md:mb-16 font-sora">
+      <div className="pb-8 sm:pb-12 border-b border-[#D6CBFF] dark:border-[#201D2A] mb-10 sm:mb-14 font-sora">
         <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
           <div>
             <span className="font-sora text-[10.5px] sm:text-[11px] uppercase tracking-[0.24em] text-[#583C7E]/75 dark:text-[#8D879C]">
@@ -464,7 +464,7 @@ export default experience;`;
                       animate={{ opacity: 1, y: 0 }}
                       exit={{ opacity: 0, y: -6 }}
                       transition={{ duration: 0.28, ease: "easeOut" }}
-                      className="font-mono text-xs sm:text-[13.5px] leading-relaxed flex items-start"
+                      className="font-mono text-[13px] md:text-[14px] leading-relaxed flex items-start"
                     >
                       {/* Line Numbers Column */}
                       <div className="select-none text-[#94A3B8] dark:text-[#524968] text-right pr-4 sm:pr-6 shrink-0 space-y-1 font-mono">

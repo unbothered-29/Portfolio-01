@@ -151,7 +151,7 @@ export function PersonalEditorialSpread() {
     <section
       id="beyond"
       aria-labelledby="beyond-heading"
-      className="relative z-10 w-full max-w-[1240px] mx-auto px-4 sm:px-8 md:px-12 py-14 sm:py-22 md:py-28 lg:py-32 font-sora"
+      className="relative z-10 w-full max-w-[1240px] mx-auto px-4 sm:px-8 md:px-12 py-16 md:py-24 font-sora"
     >
       {/* Top quiet hairline framing the spread */}
       <div

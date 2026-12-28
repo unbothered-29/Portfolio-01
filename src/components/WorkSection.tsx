@@ -14,7 +14,7 @@ export function WorkSection({ onSelectProject }: WorkSectionProps) {
   return (
     <section
       id="work"
-      className="relative z-10 w-full max-w-[1280px] mx-auto px-4 sm:px-8 md:px-12 py-16 sm:py-24 md:py-36"
+      className="relative z-10 w-full max-w-[1280px] mx-auto px-4 sm:px-8 md:px-12 py-16 md:py-24"
     >
       {/* 
         Clean Minimal Section Header: "My projects."
@@ -33,7 +33,7 @@ export function WorkSection({ onSelectProject }: WorkSectionProps) {
         Alternating Editorial Showcase of 5 Projects with Scroll Stacking Effect
         Each card sticks on scroll and stacks with the subsequent project
       */}
-      <div className="relative space-y-12 sm:space-y-20 pb-16 sm:pb-28">
+      <div className="relative space-y-12 sm:space-y-20">
         {curatedProjects.map((project, idx) => (
           <ProjectCard
             key={project.id}

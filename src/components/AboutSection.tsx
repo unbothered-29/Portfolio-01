@@ -29,7 +29,7 @@ export function AboutSection() {
   return (
     <section
       id="about"
-      className="relative z-10 w-full max-w-[1240px] mx-auto px-4 sm:px-8 md:px-12 py-16 md:py-28 font-sora"
+      className="relative z-10 w-full max-w-[1240px] mx-auto px-4 sm:px-8 md:px-12 py-16 md:py-24 font-sora"
     >
       {/* Large Translucent Glass Panel */}
       <GlassCard className="p-6 sm:p-10 md:p-14 lg:p-16">

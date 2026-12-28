@@ -102,7 +102,7 @@ export function ProjectCard({ project, onSelect, index }: ProjectCardProps) {
         </p>
 
         {/* Project Narrative */}
-        <p className="mt-4 text-sm sm:text-base text-[#583C7E]/80 dark:text-[#8E879B] leading-relaxed line-clamp-3 font-sora">
+        <p className="mt-4 text-sm sm:text-base text-[#583C7E]/80 dark:text-[#8E879B] leading-relaxed font-sora">
           {project.brief}
         </p>
 
