@@ -40,14 +40,32 @@ export function ProjectCard({ project, onSelect, index }: ProjectCardProps) {
           isEven ? "lg:order-2" : "lg:order-1"
         )}
       >
-        <div className="relative w-full aspect-[16/10] overflow-hidden rounded-xl sm:rounded-2xl bg-[#EBE8F0] dark:bg-[#15141D] border border-[#D6CBFF]/60 dark:border-white/[0.08] transition-all duration-500 group-hover:border-[#C4B5FD] dark:group-hover:border-white/20 group-hover:shadow-[0_20px_50px_rgba(24,15,46,0.1)] dark:group-hover:shadow-[0_20px_50px_rgba(0,0,0,0.7)]">
-          <img
-            src={project.image}
-            alt={project.altText}
-            loading="lazy"
-            className="w-full h-full object-cover object-top transform transition-transform duration-500 ease-out group-hover:scale-105"
-          />
-        </div>
+        {project.liveUrl ? (
+          <a
+            href={project.liveUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            onClick={(e) => e.stopPropagation()}
+            aria-label={`Open ${project.title} live website (opens in a new tab)`}
+            className="block relative w-full aspect-[16/10] overflow-hidden rounded-xl sm:rounded-2xl bg-[#EBE8F0] dark:bg-[#15141D] border border-[#D6CBFF]/60 dark:border-white/[0.08] transition-all duration-500 group-hover:border-[#C4B5FD] dark:group-hover:border-white/20 group-hover:shadow-[0_20px_50px_rgba(24,15,46,0.1)] dark:group-hover:shadow-[0_20px_50px_rgba(0,0,0,0.7)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#583C7E] dark:focus-visible:ring-[#C4B5FD] focus-visible:ring-offset-4 focus-visible:ring-offset-[#FAFAFA] dark:focus-visible:ring-offset-[#09080E]"
+          >
+            <img
+              src={project.image}
+              alt={project.altText}
+              loading="lazy"
+              className="w-full h-full object-cover object-top transform transition-transform duration-500 ease-out group-hover:scale-105"
+            />
+          </a>
+        ) : (
+          <div className="relative w-full aspect-[16/10] overflow-hidden rounded-xl sm:rounded-2xl bg-[#EBE8F0] dark:bg-[#15141D] border border-[#D6CBFF]/60 dark:border-white/[0.08] transition-all duration-500 group-hover:border-[#C4B5FD] dark:group-hover:border-white/20 group-hover:shadow-[0_20px_50px_rgba(24,15,46,0.1)] dark:group-hover:shadow-[0_20px_50px_rgba(0,0,0,0.7)]">
+            <img
+              src={project.image}
+              alt={project.altText}
+              loading="lazy"
+              className="w-full h-full object-cover object-top transform transition-transform duration-500 ease-out group-hover:scale-105"
+            />
+          </div>
+        )}
       </div>
 
       {/* 
