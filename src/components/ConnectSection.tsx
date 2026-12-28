@@ -31,13 +31,15 @@ export function ConnectSection({ onOpenContactModal }: ConnectSectionProps = {})
         setIsHovered(false);
         setMousePos(null);
       }}
-      className="relative z-10 w-full max-w-[1240px] mx-auto px-4 sm:px-8 md:px-12 py-24 sm:py-32 md:py-40 font-sora select-none overflow-hidden"
+      className="relative z-10 w-full py-24 sm:py-32 md:py-40 font-sora select-none overflow-hidden"
     >
       {/* 1. Delicate Top Fading Architectural Hairline */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute top-0 inset-x-8 sm:inset-x-16 h-px bg-gradient-to-r from-transparent via-[#C4B5FD]/45 dark:via-white/12 to-transparent"
-      />
+        className="pointer-events-none absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-[1240px] px-8 sm:px-16"
+      >
+        <div className="w-full h-px bg-gradient-to-r from-transparent via-[#C4B5FD]/45 dark:via-white/12 to-transparent" />
+      </div>
 
       {/* 2. Interactive Spotlight that follows the user's cursor */}
       {mousePos && (
@@ -172,19 +174,14 @@ export function ConnectSection({ onOpenContactModal }: ConnectSectionProps = {})
       {/* 8. Minimal Architectural Corner Coordinates */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute top-4 left-6 sm:left-12 font-mono text-[11px] text-[#583C7E]/30 dark:text-white/20 select-none"
+        className="pointer-events-none absolute top-4 left-1/2 -translate-x-1/2 w-full max-w-[1240px] px-6 sm:px-12 flex items-center justify-between font-mono text-[11px] text-[#583C7E]/30 dark:text-white/20 select-none"
       >
-        +
-      </div>
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute top-4 right-6 sm:right-12 font-mono text-[11px] text-[#583C7E]/30 dark:text-white/20 select-none"
-      >
-        +
+        <span>+</span>
+        <span>+</span>
       </div>
 
       {/* Main Foreground Content */}
-      <div className="relative z-10 flex flex-col items-center text-center max-w-3xl mx-auto">
+      <div className="relative z-10 flex flex-col items-center text-center max-w-3xl mx-auto px-4 sm:px-8">
         {/* Eyebrow Pill */}
         <div className="inline-flex items-center px-4 py-1.5 rounded-full bg-white/[0.65] dark:bg-white/[0.06] backdrop-blur-md border border-[#D6CBFF] dark:border-white/10 shadow-[0_2px_8px_rgba(24,15,46,0.03)] mb-5 sm:mb-6">
           <span className="text-[10.5px] sm:text-[11px] font-semibold tracking-[0.2em] uppercase text-[#583C7E] dark:text-[#C4B5FD]">
@@ -233,8 +230,10 @@ export function ConnectSection({ onOpenContactModal }: ConnectSectionProps = {})
       {/* 9. Delicate Bottom Fading Architectural Hairline */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute bottom-0 inset-x-8 sm:inset-x-16 h-px bg-gradient-to-r from-transparent via-[#C4B5FD]/45 dark:via-white/12 to-transparent"
-      />
+        className="pointer-events-none absolute bottom-0 left-1/2 -translate-x-1/2 w-full max-w-[1240px] px-8 sm:px-16"
+      >
+        <div className="w-full h-px bg-gradient-to-r from-transparent via-[#C4B5FD]/45 dark:via-white/12 to-transparent" />
+      </div>
     </section>
   );
 }
