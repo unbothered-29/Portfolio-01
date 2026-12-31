@@ -1,5 +1,23 @@
 {
   "trailingSlash": false,
+  "headers": [
+    {
+      "source": "/Jessicaa_Chauhan_Resume.pdf",
+      "headers": [
+        { "key": "Content-Type", "value": "application/pdf" },
+        { "key": "Content-Disposition", "value": "attachment; filename=\"Jessicaa_Chauhan_Resume.pdf\"" },
+        { "key": "X-Content-Type-Options", "value": "nosniff" }
+      ]
+    },
+    {
+      "source": "/resume.pdf",
+      "headers": [
+        { "key": "Content-Type", "value": "application/pdf" },
+        { "key": "Content-Disposition", "value": "attachment; filename=\"Jessicaa_Chauhan_Resume.pdf\"" },
+        { "key": "X-Content-Type-Options", "value": "nosniff" }
+      ]
+    }
+  ],
   "rewrites": [
     {
       "source": "/projects/spit-sahyog",

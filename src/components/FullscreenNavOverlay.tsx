@@ -5,7 +5,7 @@ import { FaInstagram, FaLinkedin, FaGithub } from "react-icons/fa6";
 import { useTheme } from "../context/ThemeContext";
 import { DESIGNER_NAME, SOCIAL_LINKS } from "../data/portfolioData";
 import { ThemeToggle } from "./ThemeToggle";
-import { downloadResumePdf } from "../utils/downloadResume";
+import { handleResumeClick } from "../utils/downloadResume";
 
 interface NavItem {
   id: string;
@@ -71,8 +71,30 @@ export function FullscreenNavOverlay({
     }
   }, [isOpen, onClose]);
 
+  useEffect(() => {
+    if (!isOpen) {
+      setHoveredIndex(null);
+    }
+  }, [isOpen]);
+
+  const handleTouchMoveOnMenu = useCallback((e: React.TouchEvent<HTMLUListElement>) => {
+    const touch = e.touches[0];
+    if (!touch) return;
+    const target = document.elementFromPoint(touch.clientX, touch.clientY);
+    const navEl = target?.closest("[data-nav-index]") as HTMLElement | null;
+    if (navEl) {
+      const idx = Number(navEl.getAttribute("data-nav-index"));
+      if (!Number.isNaN(idx)) {
+        setHoveredIndex(idx);
+        return;
+      }
+    }
+    setHoveredIndex(null);
+  }, []);
+
   const handleItemClick = useCallback(
     (id: string) => {
+      if (id === "resume") return;
       onClose();
       // Delay navigation slightly so the closing animation initiates cleanly
       setTimeout(() => {
@@ -217,14 +239,21 @@ export function FullscreenNavOverlay({
               aria-label="Fullscreen Navigation Links"
               className="relative z-10 my-auto flex flex-col items-center justify-center text-center py-1 sm:py-2"
             >
-              <ul className="flex flex-col items-center gap-0.5 sm:gap-1 md:gap-1.5 list-none p-0 m-0 w-full max-w-3xl">
+              <ul
+                onTouchMove={handleTouchMoveOnMenu}
+                onTouchCancel={() => setHoveredIndex(null)}
+                className="flex flex-col items-center gap-2 sm:gap-1 md:gap-1.5 list-none p-0 m-0 w-full max-w-3xl touch-none"
+              >
                 {NAV_ITEMS.map((item, index) => {
                   const isHovered = hoveredIndex === index;
                   const isAnyHovered = hoveredIndex !== null;
                   const isDimmed = isAnyHovered && !isHovered;
 
                   return (
-                    <li key={item.id} className="relative w-full flex justify-center">
+                    <li
+                      key={item.id}
+                      className={`relative w-full flex justify-center ${isHovered ? "z-20" : "z-10"}`}
+                    >
                       <motion.div
                         initial={{ y: 30, opacity: 0 }}
                         animate={{ y: 0, opacity: 1 }}
@@ -247,19 +276,22 @@ export function FullscreenNavOverlay({
                         {item.id === "resume" ? (
                           <a
                             id={`nav-link-${item.id}`}
+                            data-nav-index={index}
                             href="/Jessicaa_Chauhan_Resume.pdf"
                             download="Jessicaa_Chauhan_Resume.pdf"
                             title="click to download"
                             onClick={(e) => {
-                              e.preventDefault();
-                              downloadResumePdf();
-                              window.setTimeout(onClose, 180);
+                              e.stopPropagation();
+                              setHoveredIndex(index);
+                              handleResumeClick(e);
+                              window.setTimeout(onClose, 350);
                             }}
+                            onPointerDown={() => setHoveredIndex(index)}
                             onMouseEnter={() => setHoveredIndex(index)}
                             onMouseLeave={() => setHoveredIndex(null)}
                             onFocus={() => setHoveredIndex(index)}
                             onBlur={() => setHoveredIndex(null)}
-                            className="group relative flex items-center justify-center px-4 sm:px-8 py-0.5 sm:py-1 cursor-pointer select-none focus-visible:outline-none"
+                            className="group relative flex items-center justify-center px-5 sm:px-8 py-1.5 sm:py-1 cursor-pointer select-none focus-visible:outline-none"
                           >
                             {/* Subtle Dashed Editorial Hairline Above */}
                             {isHovered && (
@@ -321,12 +353,18 @@ export function FullscreenNavOverlay({
                         ) : (
                           <button
                             id={`nav-link-${item.id}`}
-                            onClick={() => handleItemClick(item.id)}
+                            data-nav-index={index}
+                            type="button"
+                            onClick={(e) => {
+                              e.stopPropagation();
+                              handleItemClick(item.id);
+                            }}
+                            onPointerDown={() => setHoveredIndex(index)}
                             onMouseEnter={() => setHoveredIndex(index)}
                             onMouseLeave={() => setHoveredIndex(null)}
                             onFocus={() => setHoveredIndex(index)}
                             onBlur={() => setHoveredIndex(null)}
-                            className="group relative flex items-center justify-center px-4 sm:px-8 py-0.5 sm:py-1 cursor-pointer select-none focus-visible:outline-none"
+                            className="group relative flex items-center justify-center px-5 sm:px-8 py-1.5 sm:py-1 cursor-pointer select-none focus-visible:outline-none"
                           >
                             {/* Subtle Dashed Editorial Hairline Above (as in Screenshot 6) */}
                             {isHovered && (
